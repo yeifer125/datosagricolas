@@ -3,16 +3,16 @@
     "tendencia": "insuficiente"
   },
   "Apio verde (mata)": {
-    "tendencia": "sube"
+    "tendencia": "baja"
   },
   "Ayote sazón": {
     "tendencia": "estable"
   },
   "Ayote sazón mantequilla": {
-    "tendencia": "sube"
+    "tendencia": "estable"
   },
   "Ayote tierno": {
-    "tendencia": "estable"
+    "tendencia": "sube"
   },
   "Banano maduro criollo": {
     "tendencia": "estable"
@@ -24,13 +24,13 @@
     "tendencia": "baja"
   },
   "Brócoli": {
-    "tendencia": "sube"
+    "tendencia": "baja"
   },
   "Camote": {
-    "tendencia": "sube"
+    "tendencia": "baja"
   },
   "Camote Zanahoria": {
-    "tendencia": "baja"
+    "tendencia": "estable"
   },
   "Carambola": {
     "tendencia": "baja"
@@ -48,10 +48,10 @@
     "tendencia": "sube"
   },
   "Cebolla seca morada": {
-    "tendencia": "baja"
+    "tendencia": "sube"
   },
   "Cebollino": {
-    "tendencia": "sube"
+    "tendencia": "estable"
   },
   "Chayote tierno criollo": {
     "tendencia": "estable"
@@ -60,13 +60,13 @@
     "tendencia": "estable"
   },
   "Chile dulce jumbo Caja": {
-    "tendencia": "baja"
+    "tendencia": "estable"
   },
   "Chile dulce primera Caja": {
     "tendencia": "baja"
   },
   "Chile dulce segunda Caja": {
-    "tendencia": "baja"
+    "tendencia": "estable"
   },
   "Chile dulce tercera Caja": {
     "tendencia": "baja"
@@ -75,22 +75,22 @@
     "tendencia": "estable"
   },
   "Coliflor": {
-    "tendencia": "sube"
+    "tendencia": "estable"
   },
   "Culantro castilla Rollo de 10": {
-    "tendencia": "baja"
+    "tendencia": "estable"
   },
   "Elote": {
     "tendencia": "estable"
   },
   "Espinaca": {
-    "tendencia": "sube"
+    "tendencia": "estable"
   },
   "Fresa (1 Kg) Bandeja (1": {
-    "tendencia": "sube"
+    "tendencia": "estable"
   },
   "Fresa (400 g) Bandeja (400": {
-    "tendencia": "sube"
+    "tendencia": "estable"
   },
   "Guayaba China/Taiwanesa": {
     "tendencia": "estable"
@@ -102,16 +102,16 @@
     "tendencia": "baja"
   },
   "Lechuga Americana": {
-    "tendencia": "sube"
+    "tendencia": "baja"
   },
   "Limón dulce": {
     "tendencia": "insuficiente"
   },
   "Limón mandarina": {
-    "tendencia": "baja"
+    "tendencia": "sube"
   },
   "Limón mesino": {
-    "tendencia": "baja"
+    "tendencia": "sube"
   },
   "Mamón chino injertado": {
     "tendencia": "baja"
@@ -123,34 +123,34 @@
     "tendencia": "estable"
   },
   "Manga grande Cavallini Caja plástica (17": {
-    "tendencia": "sube"
+    "tendencia": "baja"
   },
   "Manga grande Tommy Caja plástica (17": {
-    "tendencia": "sube"
+    "tendencia": "estable"
   },
   "Manzana Anna de Costa Rica": {
     "tendencia": "estable"
   },
   "Maracuyá": {
-    "tendencia": "estable"
+    "tendencia": "sube"
   },
   "Melón Cantaloupe": {
-    "tendencia": "sube"
+    "tendencia": "estable"
   },
   "Mora congelada": {
-    "tendencia": "sube"
+    "tendencia": "estable"
   },
   "Mora fresca": {
-    "tendencia": "sube"
+    "tendencia": "estable"
   },
   "Nance": {
     "tendencia": "baja"
   },
   "Naranja dulce": {
-    "tendencia": "estable"
+    "tendencia": "sube"
   },
   "Naranjilla": {
-    "tendencia": "sube"
+    "tendencia": "estable"
   },
   "Ñampí": {
     "tendencia": "estable"
@@ -165,13 +165,13 @@
     "tendencia": "estable"
   },
   "Papa semilla Malla (45": {
-    "tendencia": "estable"
+    "tendencia": "sube"
   },
   "Papa semillón Malla (45": {
-    "tendencia": "estable"
+    "tendencia": "sube"
   },
   "Papaya híbrida": {
-    "tendencia": "sube"
+    "tendencia": "baja"
   },
   "Pejibaye": {
     "tendencia": "baja"
@@ -183,13 +183,13 @@
     "tendencia": "estable"
   },
   "Piña - mediana": {
-    "tendencia": "baja"
+    "tendencia": "sube"
   },
   "Piña - pequeña": {
-    "tendencia": "baja"
+    "tendencia": "estable"
   },
   "Pipa pelada": {
-    "tendencia": "sube"
+    "tendencia": "estable"
   },
   "Pitahaya": {
     "tendencia": "baja"
@@ -201,25 +201,25 @@
     "tendencia": "baja"
   },
   "Remolacha": {
-    "tendencia": "sube"
+    "tendencia": "estable"
   },
   "Repollo morado": {
-    "tendencia": "sube"
+    "tendencia": "estable"
   },
   "Repollo verde": {
-    "tendencia": "sube"
-  },
-  "Sandía de campo - grande": {
-    "tendencia": "sube"
-  },
-  "Sandía de campo - mediana": {
-    "tendencia": "sube"
-  },
-  "Tamarindo": {
     "tendencia": "baja"
   },
+  "Sandía de campo - grande": {
+    "tendencia": "baja"
+  },
+  "Sandía de campo - mediana": {
+    "tendencia": "baja"
+  },
+  "Tamarindo": {
+    "tendencia": "estable"
+  },
   "Tiquisque": {
-    "tendencia": "sube"
+    "tendencia": "estable"
   },
   "Tomate primera Caja plástica (18": {
     "tendencia": "baja"
@@ -228,19 +228,19 @@
     "tendencia": "baja"
   },
   "Tomate tercera Caja plástica (18": {
-    "tendencia": "baja"
-  },
-  "Vainica": {
     "tendencia": "estable"
   },
-  "Yuca parafinada": {
+  "Vainica": {
     "tendencia": "baja"
+  },
+  "Yuca parafinada": {
+    "tendencia": "estable"
   },
   "Yuplón": {
     "tendencia": "estable"
   },
   "Zanahoria primera Malla (45": {
-    "tendencia": "sube"
+    "tendencia": "estable"
   },
   "Zuquini": {
     "tendencia": "sube"
@@ -252,13 +252,13 @@
     "tendencia": "estable"
   },
   "Papa roja Malla (45": {
-    "tendencia": "sube"
+    "tendencia": "insuficiente"
   },
   "Guanábana injertada": {
-    "tendencia": "sube"
+    "tendencia": "insuficiente"
   },
   "Manga grande Keitt Caja plástica (17": {
-    "tendencia": "sube"
+    "tendencia": "baja"
   },
   "Manga pequeña Mora Caja plástica (17": {
     "tendencia": "estable"
@@ -867,6 +867,6 @@
     "tendencia": "insuficiente"
   },
   "Zucchini": {
-    "tendencia": "baja"
+    "tendencia": "sube"
   }
 }
