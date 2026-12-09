@@ -3,19 +3,19 @@
     "tendencia": "insuficiente"
   },
   "Apio verde (mata)": {
-    "tendencia": "baja"
+    "tendencia": "sube"
   },
   "Ayote sazón": {
     "tendencia": "estable"
   },
   "Ayote sazón mantequilla": {
-    "tendencia": "estable"
+    "tendencia": "baja"
   },
   "Ayote tierno": {
     "tendencia": "sube"
   },
   "Banano maduro criollo": {
-    "tendencia": "estable"
+    "tendencia": "sube"
   },
   "Banano maduro rechazo de exportación": {
     "tendencia": "baja"
@@ -60,13 +60,13 @@
     "tendencia": "estable"
   },
   "Chile dulce jumbo Caja": {
-    "tendencia": "estable"
+    "tendencia": "baja"
   },
   "Chile dulce primera Caja": {
     "tendencia": "baja"
   },
   "Chile dulce segunda Caja": {
-    "tendencia": "estable"
+    "tendencia": "baja"
   },
   "Chile dulce tercera Caja": {
     "tendencia": "baja"
@@ -75,10 +75,10 @@
     "tendencia": "estable"
   },
   "Coliflor": {
-    "tendencia": "estable"
+    "tendencia": "baja"
   },
   "Culantro castilla Rollo de 10": {
-    "tendencia": "estable"
+    "tendencia": "baja"
   },
   "Elote": {
     "tendencia": "estable"
@@ -111,7 +111,7 @@
     "tendencia": "sube"
   },
   "Limón mesino": {
-    "tendencia": "sube"
+    "tendencia": "estable"
   },
   "Mamón chino injertado": {
     "tendencia": "baja"
@@ -126,7 +126,7 @@
     "tendencia": "baja"
   },
   "Manga grande Tommy Caja plástica (17": {
-    "tendencia": "estable"
+    "tendencia": "baja"
   },
   "Manzana Anna de Costa Rica": {
     "tendencia": "estable"
@@ -135,7 +135,7 @@
     "tendencia": "sube"
   },
   "Melón Cantaloupe": {
-    "tendencia": "estable"
+    "tendencia": "sube"
   },
   "Mora congelada": {
     "tendencia": "estable"
@@ -183,7 +183,7 @@
     "tendencia": "estable"
   },
   "Piña - mediana": {
-    "tendencia": "sube"
+    "tendencia": "estable"
   },
   "Piña - pequeña": {
     "tendencia": "estable"
@@ -225,13 +225,13 @@
     "tendencia": "baja"
   },
   "Tomate segunda Caja plástica (18": {
-    "tendencia": "baja"
-  },
-  "Tomate tercera Caja plástica (18": {
     "tendencia": "estable"
   },
+  "Tomate tercera Caja plástica (18": {
+    "tendencia": "sube"
+  },
   "Vainica": {
-    "tendencia": "baja"
+    "tendencia": "sube"
   },
   "Yuca parafinada": {
     "tendencia": "estable"
@@ -255,7 +255,7 @@
     "tendencia": "insuficiente"
   },
   "Guanábana injertada": {
-    "tendencia": "insuficiente"
+    "tendencia": "estable"
   },
   "Manga grande Keitt Caja plástica (17": {
     "tendencia": "baja"
@@ -330,7 +330,7 @@
     "tendencia": "insuficiente"
   },
   "Banano rechazo de exportación (verde y maduro)": {
-    "tendencia": "estable"
+    "tendencia": "sube"
   },
   "Plátano primera (verde y maduro)": {
     "tendencia": "sube"
