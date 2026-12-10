@@ -1,0 +1,3354 @@
+{
+  "Apio verde (mata)": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 1300.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 1300.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 1200.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 1300.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 1300.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 1300.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 1300.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 1300.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 1300.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 1300.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 1200.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 1300.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 1400.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 1300.0
+    }
+  ],
+  "Ayote sazón": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 300.0
+    }
+  ],
+  "Banano maduro criollo": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 30.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 30.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 30.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 30.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 30.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 30.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 30.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 30.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 30.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 30.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 30.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 35.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 35.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 35.0
+    }
+  ],
+  "Banano rechazo de exportación (verde y maduro)": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 3000.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 3000.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 3000.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 3000.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 3000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 3000.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 3000.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 3000.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 3000.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 3000.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 3000.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 3000.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 3500.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 3500.0
+    }
+  ],
+  "Brócoli": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 1200.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 700.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 600.0
+    }
+  ],
+  "Camote": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 1200.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 1100.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 1200.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 1200.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 1200.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 1000.0
+    }
+  ],
+  "Cebolla seca amarilla burra": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 950.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 1100.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 1200.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 1200.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 1300.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 1500.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 1600.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 1700.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 1700.0
+    }
+  ],
+  "Cebolla seca amarilla suelta": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 950.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 950.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 950.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 1100.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 1200.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 1200.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 1300.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 1500.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 1600.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 1700.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 1600.0
+    }
+  ],
+  "Cebolla seca amarilla trenza": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 950.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 950.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 950.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 1100.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 1200.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 1200.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 1300.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 1500.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 1600.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 1700.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 1600.0
+    }
+  ],
+  "Cebolla seca morada": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 1200.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 1200.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 1200.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 1300.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 1200.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 1300.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 1400.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 1500.0
+    }
+  ],
+  "Chayote tierno criollo": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 15000.0
+    }
+  ],
+  "Chayote tierno quelite": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 10000.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 10000.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 10000.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 12000.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 12000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 10000.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 10000.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 10000.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 10000.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 10000.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 10000.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 12000.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 10000.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 12000.0
+    }
+  ],
+  "Chile dulce jumbo Caja": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 34000.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 32000.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 32000.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 24000.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 25000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 19000.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 24000.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 24000.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 31000.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 31000.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 34000.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 30000.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 32000.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 20000.0
+    }
+  ],
+  "Chile dulce primera Caja": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 32000.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 28000.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 30000.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 19000.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 19000.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 30000.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 30000.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 30000.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 28000.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 27000.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 16000.0
+    }
+  ],
+  "Chile dulce segunda Caja": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 30000.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 28000.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 28000.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 19000.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 19000.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 28000.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 28000.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 30000.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 27000.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 27000.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 13000.0
+    }
+  ],
+  "Chile dulce tercera Caja": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 19000.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 18000.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 18000.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 14000.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 12000.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 14000.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 17000.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 16000.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 17000.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 16000.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 17000.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 10000.0
+    }
+  ],
+  "Coliflor": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 1500.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 1500.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 1500.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 1500.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 1500.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 1500.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 1300.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 1300.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 1500.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 1300.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 1500.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 1500.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 1300.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 1200.0
+    }
+  ],
+  "Culantro castilla Rollo de 10": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 800.0
+    }
+  ],
+  "Elote": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 120.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 120.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 120.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 120.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 120.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 120.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 120.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 120.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 120.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 120.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 120.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 150.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 120.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 120.0
+    }
+  ],
+  "Jengibre sazón": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 1000.0
+    }
+  ],
+  "Lechuga Americana": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 250.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 250.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 250.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 250.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 250.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 250.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 250.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 250.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 250.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 250.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 250.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 250.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 250.0
+    }
+  ],
+  "Limón mandarina": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 50.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 60.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 60.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 60.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 60.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 50.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 60.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 60.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 60.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 60.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 60.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 60.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 60.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 60.0
+    }
+  ],
+  "Limón mesino": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 100.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 100.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 100.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 100.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 100.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 100.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 100.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 100.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 120.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 120.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 120.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 120.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 100.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 120.0
+    }
+  ],
+  "Mandarina primera": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 200.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 200.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 200.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 200.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 200.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 200.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 200.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 200.0
+    }
+  ],
+  "Mandarina segunda": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 150.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 150.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 150.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 150.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 150.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 150.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 150.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 150.0
+    }
+  ],
+  "Manga grande Cavallini Caja plástica (17": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 22000.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 22000.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 22000.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 18000.0
+    }
+  ],
+  "Manga grande Keitt Caja plástica (17": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 13000.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 14000.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 13000.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 12000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 12000.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 13000.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 13000.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 12000.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 13000.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 13000.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 12000.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 12000.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 12000.0
+    }
+  ],
+  "Manga grande Tommy Caja plástica (17": [
+    {
+      "fecha": "2026-11-24",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 22000.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 18000.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 18000.0
+    }
+  ],
+  "Melón Cantaloupe": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 700.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 700.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 900.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 900.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 1000.0
+    }
+  ],
+  "Naranja dulce": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 100.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 120.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 120.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 100.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 120.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 100.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 120.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 120.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 120.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 120.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 120.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 120.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 120.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 120.0
+    }
+  ],
+  "Ñampí": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 900.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 1000.0
+    }
+  ],
+  "Papa amarilla primera Malla (45": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 22000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 25000.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 25000.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 32000.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 38000.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 38000.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 35000.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 33000.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 32000.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 30000.0
+    }
+  ],
+  "Papa blanca primera Malla (45": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 23000.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 22000.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 23000.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 22000.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 23000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 28000.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 30000.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 35000.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 40000.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 40000.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 37000.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 35000.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 35000.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 35000.0
+    }
+  ],
+  "Papa semilla Malla (45": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 10000.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 10000.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 10000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 12000.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 12000.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 15000.0
+    }
+  ],
+  "Papa semillón Malla (45": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 10000.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 10000.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 10000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 12000.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 12000.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 15000.0
+    }
+  ],
+  "Papaya híbrida": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 850.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 700.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 650.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 700.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 700.0
+    }
+  ],
+  "Pepino": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 250.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 350.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 350.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 250.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 350.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 350.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 350.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 350.0
+    }
+  ],
+  "Piña - grande": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 1100.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 1200.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 1200.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 1200.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 1000.0
+    }
+  ],
+  "Piña - mediana": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 900.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 900.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 900.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 900.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 900.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 800.0
+    }
+  ],
+  "Piña - pequeña": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 700.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 700.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 700.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 700.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 700.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 700.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 700.0
+    }
+  ],
+  "Plátano primera (verde y maduro)": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 240.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 240.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 240.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 250.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 250.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 240.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 250.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 250.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 250.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 250.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 250.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 280.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 270.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 280.0
+    }
+  ],
+  "Plátano segunda (verde y maduro)": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 180.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 220.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 200.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 200.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 200.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 200.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 200.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 200.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 200.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 220.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 200.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 200.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 200.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 200.0
+    }
+  ],
+  "Remolacha": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 400.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 400.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 400.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 400.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 400.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 400.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 400.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 400.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 400.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 400.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 400.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 400.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 400.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 400.0
+    }
+  ],
+  "Repollo morado": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 1800.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 1800.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 1800.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 1800.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 1800.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 2000.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 2000.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 1800.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 1800.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 1800.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 1800.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 1700.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 1800.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 1800.0
+    }
+  ],
+  "Repollo verde": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 500.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 500.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 500.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 500.0
+    }
+  ],
+  "Sandía de campo - grande": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 700.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 500.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 500.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 650.0
+    }
+  ],
+  "Sandía de campo - mediana": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 500.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 400.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 400.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 450.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 400.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 400.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 400.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 400.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 400.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 400.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 450.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 400.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 400.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 400.0
+    }
+  ],
+  "Tiquisque": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 2000.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 2000.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 2000.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 2000.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 2000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 2000.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 1800.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 2000.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 2000.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 2000.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 2000.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 2000.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 2000.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 2000.0
+    }
+  ],
+  "Tomate primera Caja plástica (18": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 19000.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 17000.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 17000.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 20000.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 19000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 14000.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 14000.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 17000.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 17000.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 18000.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 15000.0
+    }
+  ],
+  "Tomate segunda Caja plástica (18": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 17000.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 16000.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 16000.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 18000.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 18000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 14000.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 12000.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 13000.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 14000.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 14000.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 16000.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 16000.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 17000.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 14000.0
+    }
+  ],
+  "Tomate tercera Caja plástica (18": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 14000.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 16000.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 16000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 13000.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 11000.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 12000.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 13000.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 13000.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 14000.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 14000.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 15000.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 12000.0
+    }
+  ],
+  "Vainica": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 600.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 500.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 700.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 700.0
+    }
+  ],
+  "Yuca parafinada": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 350.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 300.0
+    }
+  ],
+  "Zanahoria primera Malla (45": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 35000.0
+    },
+    {
+      "fecha": "2026-11-24",
+      "promedio": 35000.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 36000.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 35000.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 38000.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 38000.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 38000.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 38000.0
+    },
+    {
+      "fecha": "2026-12-03",
+      "promedio": 38000.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 38000.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 35000.0
+    },
+    {
+      "fecha": "2026-12-08",
+      "promedio": 35000.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 35000.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 32000.0
+    }
+  ],
+  "Zucchini": [
+    {
+      "fecha": "2026-11-23",
+      "promedio": 200.0
+    },
+    {
+      "fecha": "2026-11-25",
+      "promedio": 200.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 200.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 250.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 250.0
+    },
+    {
+      "fecha": "2026-12-04",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-12-07",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 400.0
+    }
+  ],
+  "Ayote sazón mantequilla": [
+    {
+      "fecha": "2026-11-25",
+      "promedio": 900.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 900.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 800.0
+    }
+  ],
+  "Ayote tierno": [
+    {
+      "fecha": "2026-11-25",
+      "promedio": 300.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 400.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 500.0
+    }
+  ],
+  "Camote Zanahoria": [
+    {
+      "fecha": "2026-11-25",
+      "promedio": 1300.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 1300.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 1300.0
+    }
+  ],
+  "Carambola": [
+    {
+      "fecha": "2026-11-25",
+      "promedio": 800.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 700.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 700.0
+    }
+  ],
+  "Cas": [
+    {
+      "fecha": "2026-11-25",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 1200.0
+    }
+  ],
+  "Cebolla seca amarilla suelta importada": [
+    {
+      "fecha": "2026-11-25",
+      "promedio": 1100.0
+    },
+    {
+      "fecha": "2026-11-26",
+      "promedio": 1200.0
+    },
+    {
+      "fecha": "2026-11-27",
+      "promedio": 1100.0
+    },
+    {
+      "fecha": "2026-11-30",
+      "promedio": 1100.0
+    },
+    {
+      "fecha": "2026-12-01",
+      "promedio": 1200.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 1300.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 1700.0
+    },
+    {
+      "fecha": "2026-12-10",
+      "promedio": 1700.0
+    }
+  ],
+  "Cebollino": [
+    {
+      "fecha": "2026-11-25",
+      "promedio": 250.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 250.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 250.0
+    }
+  ],
+  "Coco": [
+    {
+      "fecha": "2026-11-25",
+      "promedio": 500.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 500.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 500.0
+    }
+  ],
+  "Espinaca": [
+    {
+      "fecha": "2026-11-25",
+      "promedio": 250.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 250.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 250.0
+    }
+  ],
+  "Fresa (1 Kg) Bandeja (1": [
+    {
+      "fecha": "2026-11-25",
+      "promedio": 2500.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 2500.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 2500.0
+    }
+  ],
+  "Fresa (400 g) Bandeja (400": [
+    {
+      "fecha": "2026-11-25",
+      "promedio": 1200.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 1200.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 1200.0
+    }
+  ],
+  "Guanábana injertada": [
+    {
+      "fecha": "2026-12-02",
+      "promedio": 2000.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 2000.0
+    }
+  ],
+  "Guayaba China/Taiwanesa": [
+    {
+      "fecha": "2026-11-25",
+      "promedio": 1200.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 1200.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 1200.0
+    }
+  ],
+  "Maracuyá": [
+    {
+      "fecha": "2026-11-25",
+      "promedio": 1000.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 1200.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 1200.0
+    }
+  ],
+  "Mora congelada": [
+    {
+      "fecha": "2026-11-25",
+      "promedio": 1800.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 1800.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 1800.0
+    }
+  ],
+  "Mora fresca": [
+    {
+      "fecha": "2026-11-25",
+      "promedio": 1800.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 1800.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 1800.0
+    }
+  ],
+  "Naranjilla": [
+    {
+      "fecha": "2026-11-25",
+      "promedio": 1500.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 1500.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 1500.0
+    }
+  ],
+  "Pipa pelada": [
+    {
+      "fecha": "2026-11-25",
+      "promedio": 350.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 350.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 350.0
+    }
+  ],
+  "Tamarindo": [
+    {
+      "fecha": "2026-11-25",
+      "promedio": 1800.0
+    },
+    {
+      "fecha": "2026-12-02",
+      "promedio": 1800.0
+    },
+    {
+      "fecha": "2026-12-09",
+      "promedio": 1800.0
+    }
+  ],
+  "Papa roja Malla (45": [
+    {
+      "fecha": "2026-11-25",
+      "promedio": 15000.0
+    }
+  ],
+  "Cebolla seca morada importada": [
+    {
+      "fecha": "2026-12-10",
+      "promedio": 2200.0
+    }
+  ]
+}

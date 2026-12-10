@@ -1,0 +1,4002 @@
+[
+  {
+    "producto": "Apio verde (mata)",
+    "fecha": "2026-12-07",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Ayote sazón",
+    "fecha": "2026-12-07",
+    "precio": 300.0
+  },
+  {
+    "producto": "Banano maduro criollo",
+    "fecha": "2026-12-07",
+    "precio": 30.0
+  },
+  {
+    "producto": "Banano rechazo de exportación (verde y maduro)",
+    "fecha": "2026-12-07",
+    "precio": 3000.0
+  },
+  {
+    "producto": "Brócoli",
+    "fecha": "2026-12-07",
+    "precio": 600.0
+  },
+  {
+    "producto": "Camote",
+    "fecha": "2026-12-07",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Cebolla seca amarilla burra",
+    "fecha": "2026-12-07",
+    "precio": 1500.0
+  },
+  {
+    "producto": "Cebolla seca amarilla suelta",
+    "fecha": "2026-12-07",
+    "precio": 1500.0
+  },
+  {
+    "producto": "Cebolla seca amarilla trenza",
+    "fecha": "2026-12-07",
+    "precio": 1500.0
+  },
+  {
+    "producto": "Cebolla seca morada",
+    "fecha": "2026-12-07",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Chayote tierno criollo",
+    "fecha": "2026-12-07",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Chayote tierno quelite",
+    "fecha": "2026-12-07",
+    "precio": 10000.0
+  },
+  {
+    "producto": "Chile dulce jumbo Caja",
+    "fecha": "2026-12-07",
+    "precio": 34000.0
+  },
+  {
+    "producto": "Chile dulce primera Caja",
+    "fecha": "2026-12-07",
+    "precio": 30000.0
+  },
+  {
+    "producto": "Chile dulce segunda Caja",
+    "fecha": "2026-12-07",
+    "precio": 30000.0
+  },
+  {
+    "producto": "Chile dulce tercera Caja",
+    "fecha": "2026-12-07",
+    "precio": 17000.0
+  },
+  {
+    "producto": "Coliflor",
+    "fecha": "2026-12-07",
+    "precio": 1500.0
+  },
+  {
+    "producto": "Culantro castilla Rollo de 10",
+    "fecha": "2026-12-07",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Elote",
+    "fecha": "2026-12-07",
+    "precio": 120.0
+  },
+  {
+    "producto": "Jengibre sazón",
+    "fecha": "2026-12-07",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Lechuga Americana",
+    "fecha": "2026-12-07",
+    "precio": 250.0
+  },
+  {
+    "producto": "Limón mandarina",
+    "fecha": "2026-12-07",
+    "precio": 60.0
+  },
+  {
+    "producto": "Limón mesino",
+    "fecha": "2026-12-07",
+    "precio": 120.0
+  },
+  {
+    "producto": "Mandarina primera",
+    "fecha": "2026-12-07",
+    "precio": 200.0
+  },
+  {
+    "producto": "Mandarina segunda",
+    "fecha": "2026-12-07",
+    "precio": 150.0
+  },
+  {
+    "producto": "Manga grande Cavallini Caja plástica (17",
+    "fecha": "2026-12-07",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Manga grande Keitt Caja plástica (17",
+    "fecha": "2026-12-07",
+    "precio": 13000.0
+  },
+  {
+    "producto": "Manga grande Tommy Caja plástica (17",
+    "fecha": "2026-12-07",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Melón Cantaloupe",
+    "fecha": "2026-12-07",
+    "precio": 800.0
+  },
+  {
+    "producto": "Naranja dulce",
+    "fecha": "2026-12-07",
+    "precio": 120.0
+  },
+  {
+    "producto": "Ñampí",
+    "fecha": "2026-12-07",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Papa amarilla primera Malla (45",
+    "fecha": "2026-12-07",
+    "precio": 35000.0
+  },
+  {
+    "producto": "Papa blanca primera Malla (45",
+    "fecha": "2026-12-07",
+    "precio": 37000.0
+  },
+  {
+    "producto": "Papa semilla Malla (45",
+    "fecha": "2026-12-07",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Papa semillón Malla (45",
+    "fecha": "2026-12-07",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Papaya híbrida",
+    "fecha": "2026-12-07",
+    "precio": 700.0
+  },
+  {
+    "producto": "Pepino",
+    "fecha": "2026-12-07",
+    "precio": 350.0
+  },
+  {
+    "producto": "Piña - grande",
+    "fecha": "2026-12-07",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Piña - mediana",
+    "fecha": "2026-12-07",
+    "precio": 900.0
+  },
+  {
+    "producto": "Piña - pequeña",
+    "fecha": "2026-12-07",
+    "precio": 600.0
+  },
+  {
+    "producto": "Plátano primera (verde y maduro)",
+    "fecha": "2026-12-07",
+    "precio": 250.0
+  },
+  {
+    "producto": "Plátano segunda (verde y maduro)",
+    "fecha": "2026-12-07",
+    "precio": 200.0
+  },
+  {
+    "producto": "Remolacha",
+    "fecha": "2026-12-07",
+    "precio": 400.0
+  },
+  {
+    "producto": "Repollo morado",
+    "fecha": "2026-12-07",
+    "precio": 1800.0
+  },
+  {
+    "producto": "Repollo verde",
+    "fecha": "2026-12-07",
+    "precio": 500.0
+  },
+  {
+    "producto": "Sandía de campo - grande",
+    "fecha": "2026-12-07",
+    "precio": 600.0
+  },
+  {
+    "producto": "Sandía de campo - mediana",
+    "fecha": "2026-12-07",
+    "precio": 450.0
+  },
+  {
+    "producto": "Tiquisque",
+    "fecha": "2026-12-07",
+    "precio": 2000.0
+  },
+  {
+    "producto": "Tomate primera Caja plástica (18",
+    "fecha": "2026-12-07",
+    "precio": 17000.0
+  },
+  {
+    "producto": "Tomate segunda Caja plástica (18",
+    "fecha": "2026-12-07",
+    "precio": 16000.0
+  },
+  {
+    "producto": "Tomate tercera Caja plástica (18",
+    "fecha": "2026-12-07",
+    "precio": 14000.0
+  },
+  {
+    "producto": "Vainica",
+    "fecha": "2026-12-07",
+    "precio": 500.0
+  },
+  {
+    "producto": "Yuca parafinada",
+    "fecha": "2026-12-07",
+    "precio": 300.0
+  },
+  {
+    "producto": "Zanahoria primera Malla (45",
+    "fecha": "2026-12-07",
+    "precio": 35000.0
+  },
+  {
+    "producto": "Zucchini",
+    "fecha": "2026-12-07",
+    "precio": 300.0
+  },
+  {
+    "producto": "Apio verde (mata)",
+    "fecha": "2026-12-04",
+    "precio": 1300.0
+  },
+  {
+    "producto": "Ayote sazón",
+    "fecha": "2026-12-04",
+    "precio": 300.0
+  },
+  {
+    "producto": "Banano maduro criollo",
+    "fecha": "2026-12-04",
+    "precio": 30.0
+  },
+  {
+    "producto": "Banano rechazo de exportación (verde y maduro)",
+    "fecha": "2026-12-04",
+    "precio": 3000.0
+  },
+  {
+    "producto": "Brócoli",
+    "fecha": "2026-12-04",
+    "precio": 700.0
+  },
+  {
+    "producto": "Camote",
+    "fecha": "2026-12-04",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Cebolla seca amarilla burra",
+    "fecha": "2026-12-04",
+    "precio": 1300.0
+  },
+  {
+    "producto": "Cebolla seca amarilla suelta",
+    "fecha": "2026-12-04",
+    "precio": 1300.0
+  },
+  {
+    "producto": "Cebolla seca amarilla trenza",
+    "fecha": "2026-12-04",
+    "precio": 1300.0
+  },
+  {
+    "producto": "Cebolla seca morada",
+    "fecha": "2026-12-04",
+    "precio": 1300.0
+  },
+  {
+    "producto": "Chayote tierno criollo",
+    "fecha": "2026-12-04",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Chayote tierno quelite",
+    "fecha": "2026-12-04",
+    "precio": 10000.0
+  },
+  {
+    "producto": "Chile dulce jumbo Caja",
+    "fecha": "2026-12-04",
+    "precio": 31000.0
+  },
+  {
+    "producto": "Chile dulce primera Caja",
+    "fecha": "2026-12-04",
+    "precio": 30000.0
+  },
+  {
+    "producto": "Chile dulce segunda Caja",
+    "fecha": "2026-12-04",
+    "precio": 28000.0
+  },
+  {
+    "producto": "Chile dulce tercera Caja",
+    "fecha": "2026-12-04",
+    "precio": 16000.0
+  },
+  {
+    "producto": "Coliflor",
+    "fecha": "2026-12-04",
+    "precio": 1300.0
+  },
+  {
+    "producto": "Culantro castilla Rollo de 10",
+    "fecha": "2026-12-04",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Elote",
+    "fecha": "2026-12-04",
+    "precio": 120.0
+  },
+  {
+    "producto": "Jengibre sazón",
+    "fecha": "2026-12-04",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Lechuga Americana",
+    "fecha": "2026-12-04",
+    "precio": 250.0
+  },
+  {
+    "producto": "Limón mandarina",
+    "fecha": "2026-12-04",
+    "precio": 60.0
+  },
+  {
+    "producto": "Limón mesino",
+    "fecha": "2026-12-04",
+    "precio": 120.0
+  },
+  {
+    "producto": "Mandarina primera",
+    "fecha": "2026-12-04",
+    "precio": 200.0
+  },
+  {
+    "producto": "Mandarina segunda",
+    "fecha": "2026-12-04",
+    "precio": 150.0
+  },
+  {
+    "producto": "Manga grande Cavallini Caja plástica (17",
+    "fecha": "2026-12-04",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Manga grande Keitt Caja plástica (17",
+    "fecha": "2026-12-04",
+    "precio": 13000.0
+  },
+  {
+    "producto": "Manga grande Tommy Caja plástica (17",
+    "fecha": "2026-12-04",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Melón Cantaloupe",
+    "fecha": "2026-12-04",
+    "precio": 900.0
+  },
+  {
+    "producto": "Naranja dulce",
+    "fecha": "2026-12-04",
+    "precio": 120.0
+  },
+  {
+    "producto": "Ñampí",
+    "fecha": "2026-12-04",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Papa amarilla primera Malla (45",
+    "fecha": "2026-12-04",
+    "precio": 38000.0
+  },
+  {
+    "producto": "Papa blanca primera Malla (45",
+    "fecha": "2026-12-04",
+    "precio": 40000.0
+  },
+  {
+    "producto": "Papa semilla Malla (45",
+    "fecha": "2026-12-04",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Papa semillón Malla (45",
+    "fecha": "2026-12-04",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Papaya híbrida",
+    "fecha": "2026-12-04",
+    "precio": 800.0
+  },
+  {
+    "producto": "Pepino",
+    "fecha": "2026-12-04",
+    "precio": 300.0
+  },
+  {
+    "producto": "Piña - grande",
+    "fecha": "2026-12-04",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Piña - mediana",
+    "fecha": "2026-12-04",
+    "precio": 900.0
+  },
+  {
+    "producto": "Piña - pequeña",
+    "fecha": "2026-12-04",
+    "precio": 700.0
+  },
+  {
+    "producto": "Plátano primera (verde y maduro)",
+    "fecha": "2026-12-04",
+    "precio": 250.0
+  },
+  {
+    "producto": "Plátano segunda (verde y maduro)",
+    "fecha": "2026-12-04",
+    "precio": 220.0
+  },
+  {
+    "producto": "Remolacha",
+    "fecha": "2026-12-04",
+    "precio": 400.0
+  },
+  {
+    "producto": "Repollo morado",
+    "fecha": "2026-12-04",
+    "precio": 1800.0
+  },
+  {
+    "producto": "Repollo verde",
+    "fecha": "2026-12-04",
+    "precio": 600.0
+  },
+  {
+    "producto": "Sandía de campo - grande",
+    "fecha": "2026-12-04",
+    "precio": 600.0
+  },
+  {
+    "producto": "Sandía de campo - mediana",
+    "fecha": "2026-12-04",
+    "precio": 400.0
+  },
+  {
+    "producto": "Tiquisque",
+    "fecha": "2026-12-04",
+    "precio": 2000.0
+  },
+  {
+    "producto": "Tomate primera Caja plástica (18",
+    "fecha": "2026-12-04",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Tomate segunda Caja plástica (18",
+    "fecha": "2026-12-04",
+    "precio": 14000.0
+  },
+  {
+    "producto": "Tomate tercera Caja plástica (18",
+    "fecha": "2026-12-04",
+    "precio": 13000.0
+  },
+  {
+    "producto": "Vainica",
+    "fecha": "2026-12-04",
+    "precio": 600.0
+  },
+  {
+    "producto": "Yuca parafinada",
+    "fecha": "2026-12-04",
+    "precio": 300.0
+  },
+  {
+    "producto": "Zanahoria primera Malla (45",
+    "fecha": "2026-12-04",
+    "precio": 38000.0
+  },
+  {
+    "producto": "Zucchini",
+    "fecha": "2026-12-04",
+    "precio": 300.0
+  },
+  {
+    "producto": "Apio verde (mata)",
+    "fecha": "2026-12-03",
+    "precio": 1300.0
+  },
+  {
+    "producto": "Ayote sazón",
+    "fecha": "2026-12-03",
+    "precio": 300.0
+  },
+  {
+    "producto": "Banano maduro criollo",
+    "fecha": "2026-12-03",
+    "precio": 30.0
+  },
+  {
+    "producto": "Banano rechazo de exportación (verde y maduro)",
+    "fecha": "2026-12-03",
+    "precio": 3000.0
+  },
+  {
+    "producto": "Brócoli",
+    "fecha": "2026-12-03",
+    "precio": 800.0
+  },
+  {
+    "producto": "Camote",
+    "fecha": "2026-12-03",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Cebolla seca amarilla burra",
+    "fecha": "2026-12-03",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Cebolla seca amarilla suelta",
+    "fecha": "2026-12-03",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Cebolla seca amarilla trenza",
+    "fecha": "2026-12-03",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Cebolla seca morada",
+    "fecha": "2026-12-03",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Chayote tierno criollo",
+    "fecha": "2026-12-03",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Chayote tierno quelite",
+    "fecha": "2026-12-03",
+    "precio": 10000.0
+  },
+  {
+    "producto": "Chile dulce jumbo Caja",
+    "fecha": "2026-12-03",
+    "precio": 31000.0
+  },
+  {
+    "producto": "Chile dulce primera Caja",
+    "fecha": "2026-12-03",
+    "precio": 30000.0
+  },
+  {
+    "producto": "Chile dulce segunda Caja",
+    "fecha": "2026-12-03",
+    "precio": 28000.0
+  },
+  {
+    "producto": "Chile dulce tercera Caja",
+    "fecha": "2026-12-03",
+    "precio": 17000.0
+  },
+  {
+    "producto": "Coliflor",
+    "fecha": "2026-12-03",
+    "precio": 1500.0
+  },
+  {
+    "producto": "Culantro castilla Rollo de 10",
+    "fecha": "2026-12-03",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Elote",
+    "fecha": "2026-12-03",
+    "precio": 120.0
+  },
+  {
+    "producto": "Jengibre sazón",
+    "fecha": "2026-12-03",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Lechuga Americana",
+    "fecha": "2026-12-03",
+    "precio": 250.0
+  },
+  {
+    "producto": "Limón mandarina",
+    "fecha": "2026-12-03",
+    "precio": 60.0
+  },
+  {
+    "producto": "Limón mesino",
+    "fecha": "2026-12-03",
+    "precio": 120.0
+  },
+  {
+    "producto": "Manga grande Cavallini Caja plástica (17",
+    "fecha": "2026-12-03",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Manga grande Keitt Caja plástica (17",
+    "fecha": "2026-12-03",
+    "precio": 12000.0
+  },
+  {
+    "producto": "Manga grande Tommy Caja plástica (17",
+    "fecha": "2026-12-03",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Melón Cantaloupe",
+    "fecha": "2026-12-03",
+    "precio": 800.0
+  },
+  {
+    "producto": "Naranja dulce",
+    "fecha": "2026-12-03",
+    "precio": 120.0
+  },
+  {
+    "producto": "Ñampí",
+    "fecha": "2026-12-03",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Papa amarilla primera Malla (45",
+    "fecha": "2026-12-03",
+    "precio": 38000.0
+  },
+  {
+    "producto": "Papa blanca primera Malla (45",
+    "fecha": "2026-12-03",
+    "precio": 40000.0
+  },
+  {
+    "producto": "Papaya híbrida",
+    "fecha": "2026-12-03",
+    "precio": 800.0
+  },
+  {
+    "producto": "Pepino",
+    "fecha": "2026-12-03",
+    "precio": 300.0
+  },
+  {
+    "producto": "Piña - grande",
+    "fecha": "2026-12-03",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Piña - mediana",
+    "fecha": "2026-12-03",
+    "precio": 900.0
+  },
+  {
+    "producto": "Piña - pequeña",
+    "fecha": "2026-12-03",
+    "precio": 700.0
+  },
+  {
+    "producto": "Plátano primera (verde y maduro)",
+    "fecha": "2026-12-03",
+    "precio": 250.0
+  },
+  {
+    "producto": "Plátano segunda (verde y maduro)",
+    "fecha": "2026-12-03",
+    "precio": 200.0
+  },
+  {
+    "producto": "Remolacha",
+    "fecha": "2026-12-03",
+    "precio": 400.0
+  },
+  {
+    "producto": "Repollo morado",
+    "fecha": "2026-12-03",
+    "precio": 1800.0
+  },
+  {
+    "producto": "Repollo verde",
+    "fecha": "2026-12-03",
+    "precio": 600.0
+  },
+  {
+    "producto": "Sandía de campo - grande",
+    "fecha": "2026-12-03",
+    "precio": 500.0
+  },
+  {
+    "producto": "Sandía de campo - mediana",
+    "fecha": "2026-12-03",
+    "precio": 400.0
+  },
+  {
+    "producto": "Tiquisque",
+    "fecha": "2026-12-03",
+    "precio": 2000.0
+  },
+  {
+    "producto": "Tomate primera Caja plástica (18",
+    "fecha": "2026-12-03",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Tomate segunda Caja plástica (18",
+    "fecha": "2026-12-03",
+    "precio": 14000.0
+  },
+  {
+    "producto": "Tomate tercera Caja plástica (18",
+    "fecha": "2026-12-03",
+    "precio": 13000.0
+  },
+  {
+    "producto": "Vainica",
+    "fecha": "2026-12-03",
+    "precio": 600.0
+  },
+  {
+    "producto": "Yuca parafinada",
+    "fecha": "2026-12-03",
+    "precio": 300.0
+  },
+  {
+    "producto": "Zanahoria primera Malla (45",
+    "fecha": "2026-12-03",
+    "precio": 38000.0
+  },
+  {
+    "producto": "Apio verde (mata)",
+    "fecha": "2026-12-02",
+    "precio": 1300.0
+  },
+  {
+    "producto": "Ayote sazón",
+    "fecha": "2026-12-02",
+    "precio": 300.0
+  },
+  {
+    "producto": "Ayote sazón mantequilla",
+    "fecha": "2026-12-02",
+    "precio": 900.0
+  },
+  {
+    "producto": "Ayote tierno",
+    "fecha": "2026-12-02",
+    "precio": 400.0
+  },
+  {
+    "producto": "Banano maduro criollo",
+    "fecha": "2026-12-02",
+    "precio": 30.0
+  },
+  {
+    "producto": "Banano rechazo de exportación (verde y maduro)",
+    "fecha": "2026-12-02",
+    "precio": 3000.0
+  },
+  {
+    "producto": "Brócoli",
+    "fecha": "2026-12-02",
+    "precio": 800.0
+  },
+  {
+    "producto": "Camote",
+    "fecha": "2026-12-02",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Camote Zanahoria",
+    "fecha": "2026-12-02",
+    "precio": 1300.0
+  },
+  {
+    "producto": "Carambola",
+    "fecha": "2026-12-02",
+    "precio": 700.0
+  },
+  {
+    "producto": "Cas",
+    "fecha": "2026-12-02",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Cebolla seca amarilla burra",
+    "fecha": "2026-12-02",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Cebolla seca amarilla suelta",
+    "fecha": "2026-12-02",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Cebolla seca amarilla suelta importada",
+    "fecha": "2026-12-02",
+    "precio": 1300.0
+  },
+  {
+    "producto": "Cebolla seca amarilla trenza",
+    "fecha": "2026-12-02",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Cebolla seca morada",
+    "fecha": "2026-12-02",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Cebollino",
+    "fecha": "2026-12-02",
+    "precio": 250.0
+  },
+  {
+    "producto": "Chayote tierno criollo",
+    "fecha": "2026-12-02",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Chayote tierno quelite",
+    "fecha": "2026-12-02",
+    "precio": 10000.0
+  },
+  {
+    "producto": "Chile dulce jumbo Caja",
+    "fecha": "2026-12-02",
+    "precio": 24000.0
+  },
+  {
+    "producto": "Chile dulce primera Caja",
+    "fecha": "2026-12-02",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Chile dulce segunda Caja",
+    "fecha": "2026-12-02",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Chile dulce tercera Caja",
+    "fecha": "2026-12-02",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Coco",
+    "fecha": "2026-12-02",
+    "precio": 500.0
+  },
+  {
+    "producto": "Coliflor",
+    "fecha": "2026-12-02",
+    "precio": 1300.0
+  },
+  {
+    "producto": "Culantro castilla Rollo de 10",
+    "fecha": "2026-12-02",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Elote",
+    "fecha": "2026-12-02",
+    "precio": 120.0
+  },
+  {
+    "producto": "Espinaca",
+    "fecha": "2026-12-02",
+    "precio": 250.0
+  },
+  {
+    "producto": "Fresa (1 Kg) Bandeja (1",
+    "fecha": "2026-12-02",
+    "precio": 2500.0
+  },
+  {
+    "producto": "Fresa (400 g) Bandeja (400",
+    "fecha": "2026-12-02",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Guanábana injertada",
+    "fecha": "2026-12-02",
+    "precio": 2000.0
+  },
+  {
+    "producto": "Guayaba China/Taiwanesa",
+    "fecha": "2026-12-02",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Jengibre sazón",
+    "fecha": "2026-12-02",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Lechuga Americana",
+    "fecha": "2026-12-02",
+    "precio": 250.0
+  },
+  {
+    "producto": "Limón mandarina",
+    "fecha": "2026-12-02",
+    "precio": 60.0
+  },
+  {
+    "producto": "Limón mesino",
+    "fecha": "2026-12-02",
+    "precio": 100.0
+  },
+  {
+    "producto": "Mandarina primera",
+    "fecha": "2026-12-02",
+    "precio": 200.0
+  },
+  {
+    "producto": "Mandarina segunda",
+    "fecha": "2026-12-02",
+    "precio": 150.0
+  },
+  {
+    "producto": "Manga grande Cavallini Caja plástica (17",
+    "fecha": "2026-12-02",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Manga grande Keitt Caja plástica (17",
+    "fecha": "2026-12-02",
+    "precio": 13000.0
+  },
+  {
+    "producto": "Manga grande Tommy Caja plástica (17",
+    "fecha": "2026-12-02",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Maracuyá",
+    "fecha": "2026-12-02",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Melón Cantaloupe",
+    "fecha": "2026-12-02",
+    "precio": 800.0
+  },
+  {
+    "producto": "Mora congelada",
+    "fecha": "2026-12-02",
+    "precio": 1800.0
+  },
+  {
+    "producto": "Mora fresca",
+    "fecha": "2026-12-02",
+    "precio": 1800.0
+  },
+  {
+    "producto": "Naranja dulce",
+    "fecha": "2026-12-02",
+    "precio": 120.0
+  },
+  {
+    "producto": "Naranjilla",
+    "fecha": "2026-12-02",
+    "precio": 1500.0
+  },
+  {
+    "producto": "Ñampí",
+    "fecha": "2026-12-02",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Papa amarilla primera Malla (45",
+    "fecha": "2026-12-02",
+    "precio": 32000.0
+  },
+  {
+    "producto": "Papa blanca primera Malla (45",
+    "fecha": "2026-12-02",
+    "precio": 35000.0
+  },
+  {
+    "producto": "Papa semilla Malla (45",
+    "fecha": "2026-12-02",
+    "precio": 12000.0
+  },
+  {
+    "producto": "Papa semillón Malla (45",
+    "fecha": "2026-12-02",
+    "precio": 12000.0
+  },
+  {
+    "producto": "Papaya híbrida",
+    "fecha": "2026-12-02",
+    "precio": 800.0
+  },
+  {
+    "producto": "Pepino",
+    "fecha": "2026-12-02",
+    "precio": 300.0
+  },
+  {
+    "producto": "Piña - grande",
+    "fecha": "2026-12-02",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Piña - mediana",
+    "fecha": "2026-12-02",
+    "precio": 900.0
+  },
+  {
+    "producto": "Piña - pequeña",
+    "fecha": "2026-12-02",
+    "precio": 700.0
+  },
+  {
+    "producto": "Pipa pelada",
+    "fecha": "2026-12-02",
+    "precio": 350.0
+  },
+  {
+    "producto": "Plátano primera (verde y maduro)",
+    "fecha": "2026-12-02",
+    "precio": 250.0
+  },
+  {
+    "producto": "Plátano segunda (verde y maduro)",
+    "fecha": "2026-12-02",
+    "precio": 200.0
+  },
+  {
+    "producto": "Remolacha",
+    "fecha": "2026-12-02",
+    "precio": 400.0
+  },
+  {
+    "producto": "Repollo morado",
+    "fecha": "2026-12-02",
+    "precio": 1800.0
+  },
+  {
+    "producto": "Repollo verde",
+    "fecha": "2026-12-02",
+    "precio": 600.0
+  },
+  {
+    "producto": "Sandía de campo - grande",
+    "fecha": "2026-12-02",
+    "precio": 600.0
+  },
+  {
+    "producto": "Sandía de campo - mediana",
+    "fecha": "2026-12-02",
+    "precio": 400.0
+  },
+  {
+    "producto": "Tamarindo",
+    "fecha": "2026-12-02",
+    "precio": 1800.0
+  },
+  {
+    "producto": "Tiquisque",
+    "fecha": "2026-12-02",
+    "precio": 2000.0
+  },
+  {
+    "producto": "Tomate primera Caja plástica (18",
+    "fecha": "2026-12-02",
+    "precio": 14000.0
+  },
+  {
+    "producto": "Tomate segunda Caja plástica (18",
+    "fecha": "2026-12-02",
+    "precio": 13000.0
+  },
+  {
+    "producto": "Tomate tercera Caja plástica (18",
+    "fecha": "2026-12-02",
+    "precio": 12000.0
+  },
+  {
+    "producto": "Vainica",
+    "fecha": "2026-12-02",
+    "precio": 600.0
+  },
+  {
+    "producto": "Yuca parafinada",
+    "fecha": "2026-12-02",
+    "precio": 300.0
+  },
+  {
+    "producto": "Zanahoria primera Malla (45",
+    "fecha": "2026-12-02",
+    "precio": 38000.0
+  },
+  {
+    "producto": "Zucchini",
+    "fecha": "2026-12-02",
+    "precio": 250.0
+  },
+  {
+    "producto": "Apio verde (mata)",
+    "fecha": "2026-12-01",
+    "precio": 1300.0
+  },
+  {
+    "producto": "Ayote sazón",
+    "fecha": "2026-12-01",
+    "precio": 300.0
+  },
+  {
+    "producto": "Banano maduro criollo",
+    "fecha": "2026-12-01",
+    "precio": 30.0
+  },
+  {
+    "producto": "Banano rechazo de exportación (verde y maduro)",
+    "fecha": "2026-12-01",
+    "precio": 3000.0
+  },
+  {
+    "producto": "Brócoli",
+    "fecha": "2026-12-01",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Camote",
+    "fecha": "2026-12-01",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Cebolla seca amarilla burra",
+    "fecha": "2026-12-01",
+    "precio": 1100.0
+  },
+  {
+    "producto": "Cebolla seca amarilla suelta",
+    "fecha": "2026-12-01",
+    "precio": 1100.0
+  },
+  {
+    "producto": "Cebolla seca amarilla suelta importada",
+    "fecha": "2026-12-01",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Cebolla seca amarilla trenza",
+    "fecha": "2026-12-01",
+    "precio": 1100.0
+  },
+  {
+    "producto": "Cebolla seca morada",
+    "fecha": "2026-12-01",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Chayote tierno criollo",
+    "fecha": "2026-12-01",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Chayote tierno quelite",
+    "fecha": "2026-12-01",
+    "precio": 10000.0
+  },
+  {
+    "producto": "Chile dulce jumbo Caja",
+    "fecha": "2026-12-01",
+    "precio": 24000.0
+  },
+  {
+    "producto": "Chile dulce primera Caja",
+    "fecha": "2026-12-01",
+    "precio": 19000.0
+  },
+  {
+    "producto": "Chile dulce segunda Caja",
+    "fecha": "2026-12-01",
+    "precio": 19000.0
+  },
+  {
+    "producto": "Chile dulce tercera Caja",
+    "fecha": "2026-12-01",
+    "precio": 14000.0
+  },
+  {
+    "producto": "Coliflor",
+    "fecha": "2026-12-01",
+    "precio": 1300.0
+  },
+  {
+    "producto": "Culantro castilla Rollo de 10",
+    "fecha": "2026-12-01",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Elote",
+    "fecha": "2026-12-01",
+    "precio": 120.0
+  },
+  {
+    "producto": "Jengibre sazón",
+    "fecha": "2026-12-01",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Lechuga Americana",
+    "fecha": "2026-12-01",
+    "precio": 250.0
+  },
+  {
+    "producto": "Limón mandarina",
+    "fecha": "2026-12-01",
+    "precio": 60.0
+  },
+  {
+    "producto": "Limón mesino",
+    "fecha": "2026-12-01",
+    "precio": 100.0
+  },
+  {
+    "producto": "Manga grande Cavallini Caja plástica (17",
+    "fecha": "2026-12-01",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Manga grande Keitt Caja plástica (17",
+    "fecha": "2026-12-01",
+    "precio": 13000.0
+  },
+  {
+    "producto": "Manga grande Tommy Caja plástica (17",
+    "fecha": "2026-12-01",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Melón Cantaloupe",
+    "fecha": "2026-12-01",
+    "precio": 800.0
+  },
+  {
+    "producto": "Naranja dulce",
+    "fecha": "2026-12-01",
+    "precio": 120.0
+  },
+  {
+    "producto": "Ñampí",
+    "fecha": "2026-12-01",
+    "precio": 900.0
+  },
+  {
+    "producto": "Papa amarilla primera Malla (45",
+    "fecha": "2026-12-01",
+    "precio": 25000.0
+  },
+  {
+    "producto": "Papa blanca primera Malla (45",
+    "fecha": "2026-12-01",
+    "precio": 30000.0
+  },
+  {
+    "producto": "Papaya híbrida",
+    "fecha": "2026-12-01",
+    "precio": 800.0
+  },
+  {
+    "producto": "Pepino",
+    "fecha": "2026-12-01",
+    "precio": 300.0
+  },
+  {
+    "producto": "Piña - grande",
+    "fecha": "2026-12-01",
+    "precio": 1100.0
+  },
+  {
+    "producto": "Piña - mediana",
+    "fecha": "2026-12-01",
+    "precio": 900.0
+  },
+  {
+    "producto": "Piña - pequeña",
+    "fecha": "2026-12-01",
+    "precio": 700.0
+  },
+  {
+    "producto": "Plátano primera (verde y maduro)",
+    "fecha": "2026-12-01",
+    "precio": 250.0
+  },
+  {
+    "producto": "Plátano segunda (verde y maduro)",
+    "fecha": "2026-12-01",
+    "precio": 200.0
+  },
+  {
+    "producto": "Remolacha",
+    "fecha": "2026-12-01",
+    "precio": 400.0
+  },
+  {
+    "producto": "Repollo morado",
+    "fecha": "2026-12-01",
+    "precio": 2000.0
+  },
+  {
+    "producto": "Repollo verde",
+    "fecha": "2026-12-01",
+    "precio": 600.0
+  },
+  {
+    "producto": "Sandía de campo - grande",
+    "fecha": "2026-12-01",
+    "precio": 600.0
+  },
+  {
+    "producto": "Sandía de campo - mediana",
+    "fecha": "2026-12-01",
+    "precio": 400.0
+  },
+  {
+    "producto": "Tiquisque",
+    "fecha": "2026-12-01",
+    "precio": 1800.0
+  },
+  {
+    "producto": "Tomate primera Caja plástica (18",
+    "fecha": "2026-12-01",
+    "precio": 14000.0
+  },
+  {
+    "producto": "Tomate segunda Caja plástica (18",
+    "fecha": "2026-12-01",
+    "precio": 12000.0
+  },
+  {
+    "producto": "Tomate tercera Caja plástica (18",
+    "fecha": "2026-12-01",
+    "precio": 11000.0
+  },
+  {
+    "producto": "Vainica",
+    "fecha": "2026-12-01",
+    "precio": 600.0
+  },
+  {
+    "producto": "Yuca parafinada",
+    "fecha": "2026-12-01",
+    "precio": 300.0
+  },
+  {
+    "producto": "Zanahoria primera Malla (45",
+    "fecha": "2026-12-01",
+    "precio": 38000.0
+  },
+  {
+    "producto": "Apio verde (mata)",
+    "fecha": "2026-11-30",
+    "precio": 1300.0
+  },
+  {
+    "producto": "Ayote sazón",
+    "fecha": "2026-11-30",
+    "precio": 300.0
+  },
+  {
+    "producto": "Banano maduro criollo",
+    "fecha": "2026-11-30",
+    "precio": 30.0
+  },
+  {
+    "producto": "Banano rechazo de exportación (verde y maduro)",
+    "fecha": "2026-11-30",
+    "precio": 3000.0
+  },
+  {
+    "producto": "Brócoli",
+    "fecha": "2026-11-30",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Camote",
+    "fecha": "2026-11-30",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Cebolla seca amarilla burra",
+    "fecha": "2026-11-30",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Cebolla seca amarilla suelta",
+    "fecha": "2026-11-30",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Cebolla seca amarilla suelta importada",
+    "fecha": "2026-11-30",
+    "precio": 1100.0
+  },
+  {
+    "producto": "Cebolla seca amarilla trenza",
+    "fecha": "2026-11-30",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Cebolla seca morada",
+    "fecha": "2026-11-30",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Chayote tierno criollo",
+    "fecha": "2026-11-30",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Chayote tierno quelite",
+    "fecha": "2026-11-30",
+    "precio": 10000.0
+  },
+  {
+    "producto": "Chile dulce jumbo Caja",
+    "fecha": "2026-11-30",
+    "precio": 19000.0
+  },
+  {
+    "producto": "Chile dulce primera Caja",
+    "fecha": "2026-11-30",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Chile dulce segunda Caja",
+    "fecha": "2026-11-30",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Chile dulce tercera Caja",
+    "fecha": "2026-11-30",
+    "precio": 12000.0
+  },
+  {
+    "producto": "Coliflor",
+    "fecha": "2026-11-30",
+    "precio": 1500.0
+  },
+  {
+    "producto": "Culantro castilla Rollo de 10",
+    "fecha": "2026-11-30",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Elote",
+    "fecha": "2026-11-30",
+    "precio": 120.0
+  },
+  {
+    "producto": "Jengibre sazón",
+    "fecha": "2026-11-30",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Lechuga Americana",
+    "fecha": "2026-11-30",
+    "precio": 250.0
+  },
+  {
+    "producto": "Limón mandarina",
+    "fecha": "2026-11-30",
+    "precio": 50.0
+  },
+  {
+    "producto": "Limón mesino",
+    "fecha": "2026-11-30",
+    "precio": 100.0
+  },
+  {
+    "producto": "Mandarina primera",
+    "fecha": "2026-11-30",
+    "precio": 200.0
+  },
+  {
+    "producto": "Mandarina segunda",
+    "fecha": "2026-11-30",
+    "precio": 150.0
+  },
+  {
+    "producto": "Manga grande Cavallini Caja plástica (17",
+    "fecha": "2026-11-30",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Manga grande Keitt Caja plástica (17",
+    "fecha": "2026-11-30",
+    "precio": 12000.0
+  },
+  {
+    "producto": "Manga grande Tommy Caja plástica (17",
+    "fecha": "2026-11-30",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Melón Cantaloupe",
+    "fecha": "2026-11-30",
+    "precio": 800.0
+  },
+  {
+    "producto": "Naranja dulce",
+    "fecha": "2026-11-30",
+    "precio": 100.0
+  },
+  {
+    "producto": "Ñampí",
+    "fecha": "2026-11-30",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Papa amarilla primera Malla (45",
+    "fecha": "2026-11-30",
+    "precio": 25000.0
+  },
+  {
+    "producto": "Papa blanca primera Malla (45",
+    "fecha": "2026-11-30",
+    "precio": 28000.0
+  },
+  {
+    "producto": "Papa semilla Malla (45",
+    "fecha": "2026-11-30",
+    "precio": 12000.0
+  },
+  {
+    "producto": "Papa semillón Malla (45",
+    "fecha": "2026-11-30",
+    "precio": 12000.0
+  },
+  {
+    "producto": "Papaya híbrida",
+    "fecha": "2026-11-30",
+    "precio": 800.0
+  },
+  {
+    "producto": "Pepino",
+    "fecha": "2026-11-30",
+    "precio": 250.0
+  },
+  {
+    "producto": "Piña - grande",
+    "fecha": "2026-11-30",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Piña - mediana",
+    "fecha": "2026-11-30",
+    "precio": 800.0
+  },
+  {
+    "producto": "Piña - pequeña",
+    "fecha": "2026-11-30",
+    "precio": 700.0
+  },
+  {
+    "producto": "Plátano primera (verde y maduro)",
+    "fecha": "2026-11-30",
+    "precio": 240.0
+  },
+  {
+    "producto": "Plátano segunda (verde y maduro)",
+    "fecha": "2026-11-30",
+    "precio": 200.0
+  },
+  {
+    "producto": "Remolacha",
+    "fecha": "2026-11-30",
+    "precio": 400.0
+  },
+  {
+    "producto": "Repollo morado",
+    "fecha": "2026-11-30",
+    "precio": 2000.0
+  },
+  {
+    "producto": "Repollo verde",
+    "fecha": "2026-11-30",
+    "precio": 600.0
+  },
+  {
+    "producto": "Sandía de campo - grande",
+    "fecha": "2026-11-30",
+    "precio": 600.0
+  },
+  {
+    "producto": "Sandía de campo - mediana",
+    "fecha": "2026-11-30",
+    "precio": 400.0
+  },
+  {
+    "producto": "Tiquisque",
+    "fecha": "2026-11-30",
+    "precio": 2000.0
+  },
+  {
+    "producto": "Tomate primera Caja plástica (18",
+    "fecha": "2026-11-30",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Tomate segunda Caja plástica (18",
+    "fecha": "2026-11-30",
+    "precio": 14000.0
+  },
+  {
+    "producto": "Tomate tercera Caja plástica (18",
+    "fecha": "2026-11-30",
+    "precio": 13000.0
+  },
+  {
+    "producto": "Vainica",
+    "fecha": "2026-11-30",
+    "precio": 600.0
+  },
+  {
+    "producto": "Yuca parafinada",
+    "fecha": "2026-11-30",
+    "precio": 300.0
+  },
+  {
+    "producto": "Zanahoria primera Malla (45",
+    "fecha": "2026-11-30",
+    "precio": 38000.0
+  },
+  {
+    "producto": "Zucchini",
+    "fecha": "2026-11-30",
+    "precio": 250.0
+  },
+  {
+    "producto": "Apio verde (mata)",
+    "fecha": "2026-11-27",
+    "precio": 1300.0
+  },
+  {
+    "producto": "Ayote sazón",
+    "fecha": "2026-11-27",
+    "precio": 300.0
+  },
+  {
+    "producto": "Banano maduro criollo",
+    "fecha": "2026-11-27",
+    "precio": 30.0
+  },
+  {
+    "producto": "Banano rechazo de exportación (verde y maduro)",
+    "fecha": "2026-11-27",
+    "precio": 3000.0
+  },
+  {
+    "producto": "Brócoli",
+    "fecha": "2026-11-27",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Camote",
+    "fecha": "2026-11-27",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Cebolla seca amarilla burra",
+    "fecha": "2026-11-27",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Cebolla seca amarilla suelta",
+    "fecha": "2026-11-27",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Cebolla seca amarilla suelta importada",
+    "fecha": "2026-11-27",
+    "precio": 1100.0
+  },
+  {
+    "producto": "Cebolla seca amarilla trenza",
+    "fecha": "2026-11-27",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Cebolla seca morada",
+    "fecha": "2026-11-27",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Chayote tierno criollo",
+    "fecha": "2026-11-27",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Chayote tierno quelite",
+    "fecha": "2026-11-27",
+    "precio": 12000.0
+  },
+  {
+    "producto": "Chile dulce jumbo Caja",
+    "fecha": "2026-11-27",
+    "precio": 25000.0
+  },
+  {
+    "producto": "Chile dulce primera Caja",
+    "fecha": "2026-11-27",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Chile dulce segunda Caja",
+    "fecha": "2026-11-27",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Chile dulce tercera Caja",
+    "fecha": "2026-11-27",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Coliflor",
+    "fecha": "2026-11-27",
+    "precio": 1500.0
+  },
+  {
+    "producto": "Culantro castilla Rollo de 10",
+    "fecha": "2026-11-27",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Elote",
+    "fecha": "2026-11-27",
+    "precio": 120.0
+  },
+  {
+    "producto": "Jengibre sazón",
+    "fecha": "2026-11-27",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Lechuga Americana",
+    "fecha": "2026-11-27",
+    "precio": 250.0
+  },
+  {
+    "producto": "Limón mandarina",
+    "fecha": "2026-11-27",
+    "precio": 60.0
+  },
+  {
+    "producto": "Limón mesino",
+    "fecha": "2026-11-27",
+    "precio": 100.0
+  },
+  {
+    "producto": "Mandarina primera",
+    "fecha": "2026-11-27",
+    "precio": 200.0
+  },
+  {
+    "producto": "Mandarina segunda",
+    "fecha": "2026-11-27",
+    "precio": 150.0
+  },
+  {
+    "producto": "Manga grande Cavallini Caja plástica (17",
+    "fecha": "2026-11-27",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Manga grande Keitt Caja plástica (17",
+    "fecha": "2026-11-27",
+    "precio": 12000.0
+  },
+  {
+    "producto": "Manga grande Tommy Caja plástica (17",
+    "fecha": "2026-11-27",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Melón Cantaloupe",
+    "fecha": "2026-11-27",
+    "precio": 800.0
+  },
+  {
+    "producto": "Naranja dulce",
+    "fecha": "2026-11-27",
+    "precio": 120.0
+  },
+  {
+    "producto": "Ñampí",
+    "fecha": "2026-11-27",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Papa amarilla primera Malla (45",
+    "fecha": "2026-11-27",
+    "precio": 22000.0
+  },
+  {
+    "producto": "Papa blanca primera Malla (45",
+    "fecha": "2026-11-27",
+    "precio": 23000.0
+  },
+  {
+    "producto": "Papa semilla Malla (45",
+    "fecha": "2026-11-27",
+    "precio": 10000.0
+  },
+  {
+    "producto": "Papa semillón Malla (45",
+    "fecha": "2026-11-27",
+    "precio": 10000.0
+  },
+  {
+    "producto": "Papaya híbrida",
+    "fecha": "2026-11-27",
+    "precio": 800.0
+  },
+  {
+    "producto": "Pepino",
+    "fecha": "2026-11-27",
+    "precio": 350.0
+  },
+  {
+    "producto": "Piña - grande",
+    "fecha": "2026-11-27",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Piña - mediana",
+    "fecha": "2026-11-27",
+    "precio": 800.0
+  },
+  {
+    "producto": "Piña - pequeña",
+    "fecha": "2026-11-27",
+    "precio": 600.0
+  },
+  {
+    "producto": "Plátano primera (verde y maduro)",
+    "fecha": "2026-11-27",
+    "precio": 250.0
+  },
+  {
+    "producto": "Plátano segunda (verde y maduro)",
+    "fecha": "2026-11-27",
+    "precio": 200.0
+  },
+  {
+    "producto": "Remolacha",
+    "fecha": "2026-11-27",
+    "precio": 400.0
+  },
+  {
+    "producto": "Repollo morado",
+    "fecha": "2026-11-27",
+    "precio": 1800.0
+  },
+  {
+    "producto": "Repollo verde",
+    "fecha": "2026-11-27",
+    "precio": 600.0
+  },
+  {
+    "producto": "Sandía de campo - grande",
+    "fecha": "2026-11-27",
+    "precio": 600.0
+  },
+  {
+    "producto": "Sandía de campo - mediana",
+    "fecha": "2026-11-27",
+    "precio": 400.0
+  },
+  {
+    "producto": "Tiquisque",
+    "fecha": "2026-11-27",
+    "precio": 2000.0
+  },
+  {
+    "producto": "Tomate primera Caja plástica (18",
+    "fecha": "2026-11-27",
+    "precio": 19000.0
+  },
+  {
+    "producto": "Tomate segunda Caja plástica (18",
+    "fecha": "2026-11-27",
+    "precio": 18000.0
+  },
+  {
+    "producto": "Tomate tercera Caja plástica (18",
+    "fecha": "2026-11-27",
+    "precio": 16000.0
+  },
+  {
+    "producto": "Vainica",
+    "fecha": "2026-11-27",
+    "precio": 600.0
+  },
+  {
+    "producto": "Yuca parafinada",
+    "fecha": "2026-11-27",
+    "precio": 300.0
+  },
+  {
+    "producto": "Zanahoria primera Malla (45",
+    "fecha": "2026-11-27",
+    "precio": 38000.0
+  },
+  {
+    "producto": "Zucchini",
+    "fecha": "2026-11-27",
+    "precio": 200.0
+  },
+  {
+    "producto": "Apio verde (mata)",
+    "fecha": "2026-11-26",
+    "precio": 1300.0
+  },
+  {
+    "producto": "Ayote sazón",
+    "fecha": "2026-11-26",
+    "precio": 300.0
+  },
+  {
+    "producto": "Banano maduro criollo",
+    "fecha": "2026-11-26",
+    "precio": 30.0
+  },
+  {
+    "producto": "Banano rechazo de exportación (verde y maduro)",
+    "fecha": "2026-11-26",
+    "precio": 3000.0
+  },
+  {
+    "producto": "Brócoli",
+    "fecha": "2026-11-26",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Camote",
+    "fecha": "2026-11-26",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Cebolla seca amarilla burra",
+    "fecha": "2026-11-26",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Cebolla seca amarilla suelta",
+    "fecha": "2026-11-26",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Cebolla seca amarilla suelta importada",
+    "fecha": "2026-11-26",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Cebolla seca amarilla trenza",
+    "fecha": "2026-11-26",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Cebolla seca morada",
+    "fecha": "2026-11-26",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Chayote tierno criollo",
+    "fecha": "2026-11-26",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Chayote tierno quelite",
+    "fecha": "2026-11-26",
+    "precio": 12000.0
+  },
+  {
+    "producto": "Chile dulce jumbo Caja",
+    "fecha": "2026-11-26",
+    "precio": 24000.0
+  },
+  {
+    "producto": "Chile dulce primera Caja",
+    "fecha": "2026-11-26",
+    "precio": 19000.0
+  },
+  {
+    "producto": "Chile dulce segunda Caja",
+    "fecha": "2026-11-26",
+    "precio": 19000.0
+  },
+  {
+    "producto": "Chile dulce tercera Caja",
+    "fecha": "2026-11-26",
+    "precio": 14000.0
+  },
+  {
+    "producto": "Coliflor",
+    "fecha": "2026-11-26",
+    "precio": 1500.0
+  },
+  {
+    "producto": "Culantro castilla Rollo de 10",
+    "fecha": "2026-11-26",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Elote",
+    "fecha": "2026-11-26",
+    "precio": 120.0
+  },
+  {
+    "producto": "Jengibre sazón",
+    "fecha": "2026-11-26",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Lechuga Americana",
+    "fecha": "2026-11-26",
+    "precio": 250.0
+  },
+  {
+    "producto": "Limón mandarina",
+    "fecha": "2026-11-26",
+    "precio": 60.0
+  },
+  {
+    "producto": "Limón mesino",
+    "fecha": "2026-11-26",
+    "precio": 100.0
+  },
+  {
+    "producto": "Manga grande Cavallini Caja plástica (17",
+    "fecha": "2026-11-26",
+    "precio": 22000.0
+  },
+  {
+    "producto": "Manga grande Keitt Caja plástica (17",
+    "fecha": "2026-11-26",
+    "precio": 13000.0
+  },
+  {
+    "producto": "Manga grande Tommy Caja plástica (17",
+    "fecha": "2026-11-26",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Melón Cantaloupe",
+    "fecha": "2026-11-26",
+    "precio": 800.0
+  },
+  {
+    "producto": "Naranja dulce",
+    "fecha": "2026-11-26",
+    "precio": 100.0
+  },
+  {
+    "producto": "Ñampí",
+    "fecha": "2026-11-26",
+    "precio": 800.0
+  },
+  {
+    "producto": "Papa amarilla primera Malla (45",
+    "fecha": "2026-11-26",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Papa blanca primera Malla (45",
+    "fecha": "2026-11-26",
+    "precio": 22000.0
+  },
+  {
+    "producto": "Papaya híbrida",
+    "fecha": "2026-11-26",
+    "precio": 800.0
+  },
+  {
+    "producto": "Pepino",
+    "fecha": "2026-11-26",
+    "precio": 350.0
+  },
+  {
+    "producto": "Piña - grande",
+    "fecha": "2026-11-26",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Piña - mediana",
+    "fecha": "2026-11-26",
+    "precio": 800.0
+  },
+  {
+    "producto": "Piña - pequeña",
+    "fecha": "2026-11-26",
+    "precio": 600.0
+  },
+  {
+    "producto": "Plátano primera (verde y maduro)",
+    "fecha": "2026-11-26",
+    "precio": 250.0
+  },
+  {
+    "producto": "Plátano segunda (verde y maduro)",
+    "fecha": "2026-11-26",
+    "precio": 200.0
+  },
+  {
+    "producto": "Remolacha",
+    "fecha": "2026-11-26",
+    "precio": 400.0
+  },
+  {
+    "producto": "Repollo morado",
+    "fecha": "2026-11-26",
+    "precio": 1800.0
+  },
+  {
+    "producto": "Repollo verde",
+    "fecha": "2026-11-26",
+    "precio": 600.0
+  },
+  {
+    "producto": "Sandía de campo - grande",
+    "fecha": "2026-11-26",
+    "precio": 600.0
+  },
+  {
+    "producto": "Sandía de campo - mediana",
+    "fecha": "2026-11-26",
+    "precio": 450.0
+  },
+  {
+    "producto": "Tiquisque",
+    "fecha": "2026-11-26",
+    "precio": 2000.0
+  },
+  {
+    "producto": "Tomate primera Caja plástica (18",
+    "fecha": "2026-11-26",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Tomate segunda Caja plástica (18",
+    "fecha": "2026-11-26",
+    "precio": 18000.0
+  },
+  {
+    "producto": "Tomate tercera Caja plástica (18",
+    "fecha": "2026-11-26",
+    "precio": 16000.0
+  },
+  {
+    "producto": "Vainica",
+    "fecha": "2026-11-26",
+    "precio": 600.0
+  },
+  {
+    "producto": "Yuca parafinada",
+    "fecha": "2026-11-26",
+    "precio": 300.0
+  },
+  {
+    "producto": "Zanahoria primera Malla (45",
+    "fecha": "2026-11-26",
+    "precio": 35000.0
+  },
+  {
+    "producto": "Apio verde (mata)",
+    "fecha": "2026-11-25",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Ayote sazón",
+    "fecha": "2026-11-25",
+    "precio": 300.0
+  },
+  {
+    "producto": "Ayote sazón mantequilla",
+    "fecha": "2026-11-25",
+    "precio": 900.0
+  },
+  {
+    "producto": "Ayote tierno",
+    "fecha": "2026-11-25",
+    "precio": 300.0
+  },
+  {
+    "producto": "Banano maduro criollo",
+    "fecha": "2026-11-25",
+    "precio": 30.0
+  },
+  {
+    "producto": "Banano rechazo de exportación (verde y maduro)",
+    "fecha": "2026-11-25",
+    "precio": 3000.0
+  },
+  {
+    "producto": "Brócoli",
+    "fecha": "2026-11-25",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Camote",
+    "fecha": "2026-11-25",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Camote Zanahoria",
+    "fecha": "2026-11-25",
+    "precio": 1300.0
+  },
+  {
+    "producto": "Carambola",
+    "fecha": "2026-11-25",
+    "precio": 800.0
+  },
+  {
+    "producto": "Cas",
+    "fecha": "2026-11-25",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Cebolla seca amarilla burra",
+    "fecha": "2026-11-25",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Cebolla seca amarilla suelta",
+    "fecha": "2026-11-25",
+    "precio": 950.0
+  },
+  {
+    "producto": "Cebolla seca amarilla suelta importada",
+    "fecha": "2026-11-25",
+    "precio": 1100.0
+  },
+  {
+    "producto": "Cebolla seca amarilla trenza",
+    "fecha": "2026-11-25",
+    "precio": 950.0
+  },
+  {
+    "producto": "Cebolla seca morada",
+    "fecha": "2026-11-25",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Cebollino",
+    "fecha": "2026-11-25",
+    "precio": 250.0
+  },
+  {
+    "producto": "Chayote tierno criollo",
+    "fecha": "2026-11-25",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Chayote tierno quelite",
+    "fecha": "2026-11-25",
+    "precio": 10000.0
+  },
+  {
+    "producto": "Chile dulce jumbo Caja",
+    "fecha": "2026-11-25",
+    "precio": 32000.0
+  },
+  {
+    "producto": "Chile dulce primera Caja",
+    "fecha": "2026-11-25",
+    "precio": 30000.0
+  },
+  {
+    "producto": "Chile dulce segunda Caja",
+    "fecha": "2026-11-25",
+    "precio": 28000.0
+  },
+  {
+    "producto": "Chile dulce tercera Caja",
+    "fecha": "2026-11-25",
+    "precio": 18000.0
+  },
+  {
+    "producto": "Coco",
+    "fecha": "2026-11-25",
+    "precio": 500.0
+  },
+  {
+    "producto": "Coliflor",
+    "fecha": "2026-11-25",
+    "precio": 1500.0
+  },
+  {
+    "producto": "Culantro castilla Rollo de 10",
+    "fecha": "2026-11-25",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Elote",
+    "fecha": "2026-11-25",
+    "precio": 120.0
+  },
+  {
+    "producto": "Espinaca",
+    "fecha": "2026-11-25",
+    "precio": 250.0
+  },
+  {
+    "producto": "Fresa (1 Kg) Bandeja (1",
+    "fecha": "2026-11-25",
+    "precio": 2500.0
+  },
+  {
+    "producto": "Fresa (400 g) Bandeja (400",
+    "fecha": "2026-11-25",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Guayaba China/Taiwanesa",
+    "fecha": "2026-11-25",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Jengibre sazón",
+    "fecha": "2026-11-25",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Lechuga Americana",
+    "fecha": "2026-11-25",
+    "precio": 250.0
+  },
+  {
+    "producto": "Limón mandarina",
+    "fecha": "2026-11-25",
+    "precio": 60.0
+  },
+  {
+    "producto": "Limón mesino",
+    "fecha": "2026-11-25",
+    "precio": 100.0
+  },
+  {
+    "producto": "Mandarina primera",
+    "fecha": "2026-11-25",
+    "precio": 200.0
+  },
+  {
+    "producto": "Mandarina segunda",
+    "fecha": "2026-11-25",
+    "precio": 150.0
+  },
+  {
+    "producto": "Manga grande Cavallini Caja plástica (17",
+    "fecha": "2026-11-25",
+    "precio": 22000.0
+  },
+  {
+    "producto": "Manga grande Keitt Caja plástica (17",
+    "fecha": "2026-11-25",
+    "precio": 14000.0
+  },
+  {
+    "producto": "Manga grande Tommy Caja plástica (17",
+    "fecha": "2026-11-25",
+    "precio": 22000.0
+  },
+  {
+    "producto": "Maracuyá",
+    "fecha": "2026-11-25",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Melón Cantaloupe",
+    "fecha": "2026-11-25",
+    "precio": 700.0
+  },
+  {
+    "producto": "Mora congelada",
+    "fecha": "2026-11-25",
+    "precio": 1800.0
+  },
+  {
+    "producto": "Mora fresca",
+    "fecha": "2026-11-25",
+    "precio": 1800.0
+  },
+  {
+    "producto": "Naranja dulce",
+    "fecha": "2026-11-25",
+    "precio": 120.0
+  },
+  {
+    "producto": "Naranjilla",
+    "fecha": "2026-11-25",
+    "precio": 1500.0
+  },
+  {
+    "producto": "Ñampí",
+    "fecha": "2026-11-25",
+    "precio": 800.0
+  },
+  {
+    "producto": "Papa amarilla primera Malla (45",
+    "fecha": "2026-11-25",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Papa blanca primera Malla (45",
+    "fecha": "2026-11-25",
+    "precio": 23000.0
+  },
+  {
+    "producto": "Papa roja Malla (45",
+    "fecha": "2026-11-25",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Papa semilla Malla (45",
+    "fecha": "2026-11-25",
+    "precio": 10000.0
+  },
+  {
+    "producto": "Papa semillón Malla (45",
+    "fecha": "2026-11-25",
+    "precio": 10000.0
+  },
+  {
+    "producto": "Papaya híbrida",
+    "fecha": "2026-11-25",
+    "precio": 800.0
+  },
+  {
+    "producto": "Pepino",
+    "fecha": "2026-11-25",
+    "precio": 300.0
+  },
+  {
+    "producto": "Piña - grande",
+    "fecha": "2026-11-25",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Piña - mediana",
+    "fecha": "2026-11-25",
+    "precio": 800.0
+  },
+  {
+    "producto": "Piña - pequeña",
+    "fecha": "2026-11-25",
+    "precio": 600.0
+  },
+  {
+    "producto": "Pipa pelada",
+    "fecha": "2026-11-25",
+    "precio": 350.0
+  },
+  {
+    "producto": "Plátano primera (verde y maduro)",
+    "fecha": "2026-11-25",
+    "precio": 240.0
+  },
+  {
+    "producto": "Plátano segunda (verde y maduro)",
+    "fecha": "2026-11-25",
+    "precio": 200.0
+  },
+  {
+    "producto": "Remolacha",
+    "fecha": "2026-11-25",
+    "precio": 400.0
+  },
+  {
+    "producto": "Repollo morado",
+    "fecha": "2026-11-25",
+    "precio": 1800.0
+  },
+  {
+    "producto": "Repollo verde",
+    "fecha": "2026-11-25",
+    "precio": 600.0
+  },
+  {
+    "producto": "Sandía de campo - grande",
+    "fecha": "2026-11-25",
+    "precio": 600.0
+  },
+  {
+    "producto": "Sandía de campo - mediana",
+    "fecha": "2026-11-25",
+    "precio": 400.0
+  },
+  {
+    "producto": "Tamarindo",
+    "fecha": "2026-11-25",
+    "precio": 1800.0
+  },
+  {
+    "producto": "Tiquisque",
+    "fecha": "2026-11-25",
+    "precio": 2000.0
+  },
+  {
+    "producto": "Tomate primera Caja plástica (18",
+    "fecha": "2026-11-25",
+    "precio": 17000.0
+  },
+  {
+    "producto": "Tomate segunda Caja plástica (18",
+    "fecha": "2026-11-25",
+    "precio": 16000.0
+  },
+  {
+    "producto": "Tomate tercera Caja plástica (18",
+    "fecha": "2026-11-25",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Vainica",
+    "fecha": "2026-11-25",
+    "precio": 600.0
+  },
+  {
+    "producto": "Yuca parafinada",
+    "fecha": "2026-11-25",
+    "precio": 300.0
+  },
+  {
+    "producto": "Zanahoria primera Malla (45",
+    "fecha": "2026-11-25",
+    "precio": 36000.0
+  },
+  {
+    "producto": "Zucchini",
+    "fecha": "2026-11-25",
+    "precio": 200.0
+  },
+  {
+    "producto": "Apio verde (mata)",
+    "fecha": "2026-11-24",
+    "precio": 1300.0
+  },
+  {
+    "producto": "Ayote sazón",
+    "fecha": "2026-11-24",
+    "precio": 300.0
+  },
+  {
+    "producto": "Banano maduro criollo",
+    "fecha": "2026-11-24",
+    "precio": 30.0
+  },
+  {
+    "producto": "Banano rechazo de exportación (verde y maduro)",
+    "fecha": "2026-11-24",
+    "precio": 3000.0
+  },
+  {
+    "producto": "Brócoli",
+    "fecha": "2026-11-24",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Camote",
+    "fecha": "2026-11-24",
+    "precio": 1100.0
+  },
+  {
+    "producto": "Cebolla seca amarilla burra",
+    "fecha": "2026-11-24",
+    "precio": 950.0
+  },
+  {
+    "producto": "Cebolla seca amarilla suelta",
+    "fecha": "2026-11-24",
+    "precio": 950.0
+  },
+  {
+    "producto": "Cebolla seca amarilla trenza",
+    "fecha": "2026-11-24",
+    "precio": 950.0
+  },
+  {
+    "producto": "Cebolla seca morada",
+    "fecha": "2026-11-24",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Chayote tierno criollo",
+    "fecha": "2026-11-24",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Chayote tierno quelite",
+    "fecha": "2026-11-24",
+    "precio": 10000.0
+  },
+  {
+    "producto": "Chile dulce jumbo Caja",
+    "fecha": "2026-11-24",
+    "precio": 32000.0
+  },
+  {
+    "producto": "Chile dulce primera Caja",
+    "fecha": "2026-11-24",
+    "precio": 28000.0
+  },
+  {
+    "producto": "Chile dulce segunda Caja",
+    "fecha": "2026-11-24",
+    "precio": 28000.0
+  },
+  {
+    "producto": "Chile dulce tercera Caja",
+    "fecha": "2026-11-24",
+    "precio": 18000.0
+  },
+  {
+    "producto": "Coliflor",
+    "fecha": "2026-11-24",
+    "precio": 1500.0
+  },
+  {
+    "producto": "Culantro castilla Rollo de 10",
+    "fecha": "2026-11-24",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Elote",
+    "fecha": "2026-11-24",
+    "precio": 120.0
+  },
+  {
+    "producto": "Jengibre sazón",
+    "fecha": "2026-11-24",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Lechuga Americana",
+    "fecha": "2026-11-24",
+    "precio": 250.0
+  },
+  {
+    "producto": "Limón mandarina",
+    "fecha": "2026-11-24",
+    "precio": 60.0
+  },
+  {
+    "producto": "Limón mesino",
+    "fecha": "2026-11-24",
+    "precio": 100.0
+  },
+  {
+    "producto": "Manga grande Cavallini Caja plástica (17",
+    "fecha": "2026-11-24",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Manga grande Keitt Caja plástica (17",
+    "fecha": "2026-11-24",
+    "precio": 13000.0
+  },
+  {
+    "producto": "Manga grande Tommy Caja plástica (17",
+    "fecha": "2026-11-24",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Melón Cantaloupe",
+    "fecha": "2026-11-24",
+    "precio": 700.0
+  },
+  {
+    "producto": "Naranja dulce",
+    "fecha": "2026-11-24",
+    "precio": 120.0
+  },
+  {
+    "producto": "Ñampí",
+    "fecha": "2026-11-24",
+    "precio": 800.0
+  },
+  {
+    "producto": "Papa amarilla primera Malla (45",
+    "fecha": "2026-11-24",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Papa blanca primera Malla (45",
+    "fecha": "2026-11-24",
+    "precio": 22000.0
+  },
+  {
+    "producto": "Papaya híbrida",
+    "fecha": "2026-11-24",
+    "precio": 850.0
+  },
+  {
+    "producto": "Pepino",
+    "fecha": "2026-11-24",
+    "precio": 250.0
+  },
+  {
+    "producto": "Piña - grande",
+    "fecha": "2026-11-24",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Piña - mediana",
+    "fecha": "2026-11-24",
+    "precio": 800.0
+  },
+  {
+    "producto": "Piña - pequeña",
+    "fecha": "2026-11-24",
+    "precio": 700.0
+  },
+  {
+    "producto": "Plátano primera (verde y maduro)",
+    "fecha": "2026-11-24",
+    "precio": 240.0
+  },
+  {
+    "producto": "Plátano segunda (verde y maduro)",
+    "fecha": "2026-11-24",
+    "precio": 220.0
+  },
+  {
+    "producto": "Remolacha",
+    "fecha": "2026-11-24",
+    "precio": 400.0
+  },
+  {
+    "producto": "Repollo morado",
+    "fecha": "2026-11-24",
+    "precio": 1800.0
+  },
+  {
+    "producto": "Repollo verde",
+    "fecha": "2026-11-24",
+    "precio": 600.0
+  },
+  {
+    "producto": "Sandía de campo - grande",
+    "fecha": "2026-11-24",
+    "precio": 500.0
+  },
+  {
+    "producto": "Sandía de campo - mediana",
+    "fecha": "2026-11-24",
+    "precio": 400.0
+  },
+  {
+    "producto": "Tiquisque",
+    "fecha": "2026-11-24",
+    "precio": 2000.0
+  },
+  {
+    "producto": "Tomate primera Caja plástica (18",
+    "fecha": "2026-11-24",
+    "precio": 17000.0
+  },
+  {
+    "producto": "Tomate segunda Caja plástica (18",
+    "fecha": "2026-11-24",
+    "precio": 16000.0
+  },
+  {
+    "producto": "Tomate tercera Caja plástica (18",
+    "fecha": "2026-11-24",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Vainica",
+    "fecha": "2026-11-24",
+    "precio": 600.0
+  },
+  {
+    "producto": "Yuca parafinada",
+    "fecha": "2026-11-24",
+    "precio": 300.0
+  },
+  {
+    "producto": "Zanahoria primera Malla (45",
+    "fecha": "2026-11-24",
+    "precio": 35000.0
+  },
+  {
+    "producto": "Apio verde (mata)",
+    "fecha": "2026-11-23",
+    "precio": 1300.0
+  },
+  {
+    "producto": "Ayote sazón",
+    "fecha": "2026-11-23",
+    "precio": 300.0
+  },
+  {
+    "producto": "Banano maduro criollo",
+    "fecha": "2026-11-23",
+    "precio": 30.0
+  },
+  {
+    "producto": "Banano rechazo de exportación (verde y maduro)",
+    "fecha": "2026-11-23",
+    "precio": 3000.0
+  },
+  {
+    "producto": "Brócoli",
+    "fecha": "2026-11-23",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Camote",
+    "fecha": "2026-11-23",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Cebolla seca amarilla burra",
+    "fecha": "2026-11-23",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Cebolla seca amarilla suelta",
+    "fecha": "2026-11-23",
+    "precio": 950.0
+  },
+  {
+    "producto": "Cebolla seca amarilla trenza",
+    "fecha": "2026-11-23",
+    "precio": 950.0
+  },
+  {
+    "producto": "Cebolla seca morada",
+    "fecha": "2026-11-23",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Chayote tierno criollo",
+    "fecha": "2026-11-23",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Chayote tierno quelite",
+    "fecha": "2026-11-23",
+    "precio": 10000.0
+  },
+  {
+    "producto": "Chile dulce jumbo Caja",
+    "fecha": "2026-11-23",
+    "precio": 34000.0
+  },
+  {
+    "producto": "Chile dulce primera Caja",
+    "fecha": "2026-11-23",
+    "precio": 32000.0
+  },
+  {
+    "producto": "Chile dulce segunda Caja",
+    "fecha": "2026-11-23",
+    "precio": 30000.0
+  },
+  {
+    "producto": "Chile dulce tercera Caja",
+    "fecha": "2026-11-23",
+    "precio": 19000.0
+  },
+  {
+    "producto": "Coliflor",
+    "fecha": "2026-11-23",
+    "precio": 1500.0
+  },
+  {
+    "producto": "Culantro castilla Rollo de 10",
+    "fecha": "2026-11-23",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Elote",
+    "fecha": "2026-11-23",
+    "precio": 120.0
+  },
+  {
+    "producto": "Jengibre sazón",
+    "fecha": "2026-11-23",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Lechuga Americana",
+    "fecha": "2026-11-23",
+    "precio": 300.0
+  },
+  {
+    "producto": "Limón mandarina",
+    "fecha": "2026-11-23",
+    "precio": 50.0
+  },
+  {
+    "producto": "Limón mesino",
+    "fecha": "2026-11-23",
+    "precio": 100.0
+  },
+  {
+    "producto": "Mandarina primera",
+    "fecha": "2026-11-23",
+    "precio": 200.0
+  },
+  {
+    "producto": "Mandarina segunda",
+    "fecha": "2026-11-23",
+    "precio": 150.0
+  },
+  {
+    "producto": "Manga grande Cavallini Caja plástica (17",
+    "fecha": "2026-11-23",
+    "precio": 22000.0
+  },
+  {
+    "producto": "Manga grande Keitt Caja plástica (17",
+    "fecha": "2026-11-23",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Melón Cantaloupe",
+    "fecha": "2026-11-23",
+    "precio": 800.0
+  },
+  {
+    "producto": "Naranja dulce",
+    "fecha": "2026-11-23",
+    "precio": 100.0
+  },
+  {
+    "producto": "Ñampí",
+    "fecha": "2026-11-23",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Papa amarilla primera Malla (45",
+    "fecha": "2026-11-23",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Papa blanca primera Malla (45",
+    "fecha": "2026-11-23",
+    "precio": 23000.0
+  },
+  {
+    "producto": "Papa semilla Malla (45",
+    "fecha": "2026-11-23",
+    "precio": 10000.0
+  },
+  {
+    "producto": "Papa semillón Malla (45",
+    "fecha": "2026-11-23",
+    "precio": 10000.0
+  },
+  {
+    "producto": "Papaya híbrida",
+    "fecha": "2026-11-23",
+    "precio": 800.0
+  },
+  {
+    "producto": "Pepino",
+    "fecha": "2026-11-23",
+    "precio": 300.0
+  },
+  {
+    "producto": "Piña - grande",
+    "fecha": "2026-11-23",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Piña - mediana",
+    "fecha": "2026-11-23",
+    "precio": 800.0
+  },
+  {
+    "producto": "Piña - pequeña",
+    "fecha": "2026-11-23",
+    "precio": 600.0
+  },
+  {
+    "producto": "Plátano primera (verde y maduro)",
+    "fecha": "2026-11-23",
+    "precio": 240.0
+  },
+  {
+    "producto": "Plátano segunda (verde y maduro)",
+    "fecha": "2026-11-23",
+    "precio": 180.0
+  },
+  {
+    "producto": "Remolacha",
+    "fecha": "2026-11-23",
+    "precio": 400.0
+  },
+  {
+    "producto": "Repollo morado",
+    "fecha": "2026-11-23",
+    "precio": 1800.0
+  },
+  {
+    "producto": "Repollo verde",
+    "fecha": "2026-11-23",
+    "precio": 600.0
+  },
+  {
+    "producto": "Sandía de campo - grande",
+    "fecha": "2026-11-23",
+    "precio": 700.0
+  },
+  {
+    "producto": "Sandía de campo - mediana",
+    "fecha": "2026-11-23",
+    "precio": 500.0
+  },
+  {
+    "producto": "Tiquisque",
+    "fecha": "2026-11-23",
+    "precio": 2000.0
+  },
+  {
+    "producto": "Tomate primera Caja plástica (18",
+    "fecha": "2026-11-23",
+    "precio": 19000.0
+  },
+  {
+    "producto": "Tomate segunda Caja plástica (18",
+    "fecha": "2026-11-23",
+    "precio": 17000.0
+  },
+  {
+    "producto": "Tomate tercera Caja plástica (18",
+    "fecha": "2026-11-23",
+    "precio": 14000.0
+  },
+  {
+    "producto": "Vainica",
+    "fecha": "2026-11-23",
+    "precio": 600.0
+  },
+  {
+    "producto": "Yuca parafinada",
+    "fecha": "2026-11-23",
+    "precio": 300.0
+  },
+  {
+    "producto": "Zanahoria primera Malla (45",
+    "fecha": "2026-11-23",
+    "precio": 35000.0
+  },
+  {
+    "producto": "Zucchini",
+    "fecha": "2026-11-23",
+    "precio": 200.0
+  },
+  {
+    "producto": "Apio verde (mata)",
+    "fecha": "2026-12-08",
+    "precio": 1300.0
+  },
+  {
+    "producto": "Ayote sazón",
+    "fecha": "2026-12-08",
+    "precio": 300.0
+  },
+  {
+    "producto": "Banano maduro criollo",
+    "fecha": "2026-12-08",
+    "precio": 35.0
+  },
+  {
+    "producto": "Banano rechazo de exportación (verde y maduro)",
+    "fecha": "2026-12-08",
+    "precio": 3000.0
+  },
+  {
+    "producto": "Brócoli",
+    "fecha": "2026-12-08",
+    "precio": 600.0
+  },
+  {
+    "producto": "Camote",
+    "fecha": "2026-12-08",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Cebolla seca amarilla burra",
+    "fecha": "2026-12-08",
+    "precio": 1600.0
+  },
+  {
+    "producto": "Cebolla seca amarilla suelta",
+    "fecha": "2026-12-08",
+    "precio": 1600.0
+  },
+  {
+    "producto": "Cebolla seca amarilla trenza",
+    "fecha": "2026-12-08",
+    "precio": 1600.0
+  },
+  {
+    "producto": "Cebolla seca morada",
+    "fecha": "2026-12-08",
+    "precio": 1300.0
+  },
+  {
+    "producto": "Chayote tierno criollo",
+    "fecha": "2026-12-08",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Chayote tierno quelite",
+    "fecha": "2026-12-08",
+    "precio": 12000.0
+  },
+  {
+    "producto": "Chile dulce jumbo Caja",
+    "fecha": "2026-12-08",
+    "precio": 30000.0
+  },
+  {
+    "producto": "Chile dulce primera Caja",
+    "fecha": "2026-12-08",
+    "precio": 28000.0
+  },
+  {
+    "producto": "Chile dulce segunda Caja",
+    "fecha": "2026-12-08",
+    "precio": 27000.0
+  },
+  {
+    "producto": "Chile dulce tercera Caja",
+    "fecha": "2026-12-08",
+    "precio": 16000.0
+  },
+  {
+    "producto": "Coliflor",
+    "fecha": "2026-12-08",
+    "precio": 1500.0
+  },
+  {
+    "producto": "Culantro castilla Rollo de 10",
+    "fecha": "2026-12-08",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Elote",
+    "fecha": "2026-12-08",
+    "precio": 150.0
+  },
+  {
+    "producto": "Jengibre sazón",
+    "fecha": "2026-12-08",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Lechuga Americana",
+    "fecha": "2026-12-08",
+    "precio": 250.0
+  },
+  {
+    "producto": "Limón mandarina",
+    "fecha": "2026-12-08",
+    "precio": 60.0
+  },
+  {
+    "producto": "Limón mesino",
+    "fecha": "2026-12-08",
+    "precio": 120.0
+  },
+  {
+    "producto": "Manga grande Cavallini Caja plástica (17",
+    "fecha": "2026-12-08",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Manga grande Keitt Caja plástica (17",
+    "fecha": "2026-12-08",
+    "precio": 12000.0
+  },
+  {
+    "producto": "Melón Cantaloupe",
+    "fecha": "2026-12-08",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Naranja dulce",
+    "fecha": "2026-12-08",
+    "precio": 120.0
+  },
+  {
+    "producto": "Ñampí",
+    "fecha": "2026-12-08",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Papa amarilla primera Malla (45",
+    "fecha": "2026-12-08",
+    "precio": 33000.0
+  },
+  {
+    "producto": "Papa blanca primera Malla (45",
+    "fecha": "2026-12-08",
+    "precio": 35000.0
+  },
+  {
+    "producto": "Papaya híbrida",
+    "fecha": "2026-12-08",
+    "precio": 650.0
+  },
+  {
+    "producto": "Pepino",
+    "fecha": "2026-12-08",
+    "precio": 350.0
+  },
+  {
+    "producto": "Piña - grande",
+    "fecha": "2026-12-08",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Piña - mediana",
+    "fecha": "2026-12-08",
+    "precio": 800.0
+  },
+  {
+    "producto": "Piña - pequeña",
+    "fecha": "2026-12-08",
+    "precio": 600.0
+  },
+  {
+    "producto": "Plátano primera (verde y maduro)",
+    "fecha": "2026-12-08",
+    "precio": 280.0
+  },
+  {
+    "producto": "Plátano segunda (verde y maduro)",
+    "fecha": "2026-12-08",
+    "precio": 200.0
+  },
+  {
+    "producto": "Remolacha",
+    "fecha": "2026-12-08",
+    "precio": 400.0
+  },
+  {
+    "producto": "Repollo morado",
+    "fecha": "2026-12-08",
+    "precio": 1700.0
+  },
+  {
+    "producto": "Repollo verde",
+    "fecha": "2026-12-08",
+    "precio": 500.0
+  },
+  {
+    "producto": "Sandía de campo - grande",
+    "fecha": "2026-12-08",
+    "precio": 600.0
+  },
+  {
+    "producto": "Sandía de campo - mediana",
+    "fecha": "2026-12-08",
+    "precio": 400.0
+  },
+  {
+    "producto": "Tiquisque",
+    "fecha": "2026-12-08",
+    "precio": 2000.0
+  },
+  {
+    "producto": "Tomate primera Caja plástica (18",
+    "fecha": "2026-12-08",
+    "precio": 17000.0
+  },
+  {
+    "producto": "Tomate segunda Caja plástica (18",
+    "fecha": "2026-12-08",
+    "precio": 16000.0
+  },
+  {
+    "producto": "Tomate tercera Caja plástica (18",
+    "fecha": "2026-12-08",
+    "precio": 14000.0
+  },
+  {
+    "producto": "Vainica",
+    "fecha": "2026-12-08",
+    "precio": 800.0
+  },
+  {
+    "producto": "Yuca parafinada",
+    "fecha": "2026-12-08",
+    "precio": 350.0
+  },
+  {
+    "producto": "Zanahoria primera Malla (45",
+    "fecha": "2026-12-08",
+    "precio": 35000.0
+  },
+  {
+    "producto": "Apio verde (mata)",
+    "fecha": "2026-12-09",
+    "precio": 1400.0
+  },
+  {
+    "producto": "Ayote sazón",
+    "fecha": "2026-12-09",
+    "precio": 300.0
+  },
+  {
+    "producto": "Ayote sazón mantequilla",
+    "fecha": "2026-12-09",
+    "precio": 800.0
+  },
+  {
+    "producto": "Ayote tierno",
+    "fecha": "2026-12-09",
+    "precio": 500.0
+  },
+  {
+    "producto": "Banano maduro criollo",
+    "fecha": "2026-12-09",
+    "precio": 35.0
+  },
+  {
+    "producto": "Banano rechazo de exportación (verde y maduro)",
+    "fecha": "2026-12-09",
+    "precio": 3500.0
+  },
+  {
+    "producto": "Brócoli",
+    "fecha": "2026-12-09",
+    "precio": 600.0
+  },
+  {
+    "producto": "Camote",
+    "fecha": "2026-12-09",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Camote Zanahoria",
+    "fecha": "2026-12-09",
+    "precio": 1300.0
+  },
+  {
+    "producto": "Carambola",
+    "fecha": "2026-12-09",
+    "precio": 700.0
+  },
+  {
+    "producto": "Cebolla seca amarilla burra",
+    "fecha": "2026-12-09",
+    "precio": 1700.0
+  },
+  {
+    "producto": "Cebolla seca amarilla suelta",
+    "fecha": "2026-12-09",
+    "precio": 1700.0
+  },
+  {
+    "producto": "Cebolla seca amarilla suelta importada",
+    "fecha": "2026-12-09",
+    "precio": 1700.0
+  },
+  {
+    "producto": "Cebolla seca amarilla trenza",
+    "fecha": "2026-12-09",
+    "precio": 1700.0
+  },
+  {
+    "producto": "Cebolla seca morada",
+    "fecha": "2026-12-09",
+    "precio": 1400.0
+  },
+  {
+    "producto": "Cebollino",
+    "fecha": "2026-12-09",
+    "precio": 250.0
+  },
+  {
+    "producto": "Chayote tierno criollo",
+    "fecha": "2026-12-09",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Chayote tierno quelite",
+    "fecha": "2026-12-09",
+    "precio": 10000.0
+  },
+  {
+    "producto": "Chile dulce jumbo Caja",
+    "fecha": "2026-12-09",
+    "precio": 32000.0
+  },
+  {
+    "producto": "Chile dulce primera Caja",
+    "fecha": "2026-12-09",
+    "precio": 27000.0
+  },
+  {
+    "producto": "Chile dulce segunda Caja",
+    "fecha": "2026-12-09",
+    "precio": 27000.0
+  },
+  {
+    "producto": "Chile dulce tercera Caja",
+    "fecha": "2026-12-09",
+    "precio": 17000.0
+  },
+  {
+    "producto": "Coco",
+    "fecha": "2026-12-09",
+    "precio": 500.0
+  },
+  {
+    "producto": "Coliflor",
+    "fecha": "2026-12-09",
+    "precio": 1300.0
+  },
+  {
+    "producto": "Culantro castilla Rollo de 10",
+    "fecha": "2026-12-09",
+    "precio": 800.0
+  },
+  {
+    "producto": "Elote",
+    "fecha": "2026-12-09",
+    "precio": 120.0
+  },
+  {
+    "producto": "Espinaca",
+    "fecha": "2026-12-09",
+    "precio": 250.0
+  },
+  {
+    "producto": "Fresa (1 Kg) Bandeja (1",
+    "fecha": "2026-12-09",
+    "precio": 2500.0
+  },
+  {
+    "producto": "Fresa (400 g) Bandeja (400",
+    "fecha": "2026-12-09",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Guanábana injertada",
+    "fecha": "2026-12-09",
+    "precio": 2000.0
+  },
+  {
+    "producto": "Guayaba China/Taiwanesa",
+    "fecha": "2026-12-09",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Jengibre sazón",
+    "fecha": "2026-12-09",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Lechuga Americana",
+    "fecha": "2026-12-09",
+    "precio": 250.0
+  },
+  {
+    "producto": "Limón mandarina",
+    "fecha": "2026-12-09",
+    "precio": 60.0
+  },
+  {
+    "producto": "Limón mesino",
+    "fecha": "2026-12-09",
+    "precio": 100.0
+  },
+  {
+    "producto": "Mandarina primera",
+    "fecha": "2026-12-09",
+    "precio": 200.0
+  },
+  {
+    "producto": "Mandarina segunda",
+    "fecha": "2026-12-09",
+    "precio": 150.0
+  },
+  {
+    "producto": "Manga grande Cavallini Caja plástica (17",
+    "fecha": "2026-12-09",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Manga grande Keitt Caja plástica (17",
+    "fecha": "2026-12-09",
+    "precio": 12000.0
+  },
+  {
+    "producto": "Manga grande Tommy Caja plástica (17",
+    "fecha": "2026-12-09",
+    "precio": 18000.0
+  },
+  {
+    "producto": "Maracuyá",
+    "fecha": "2026-12-09",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Melón Cantaloupe",
+    "fecha": "2026-12-09",
+    "precio": 900.0
+  },
+  {
+    "producto": "Mora congelada",
+    "fecha": "2026-12-09",
+    "precio": 1800.0
+  },
+  {
+    "producto": "Mora fresca",
+    "fecha": "2026-12-09",
+    "precio": 1800.0
+  },
+  {
+    "producto": "Naranja dulce",
+    "fecha": "2026-12-09",
+    "precio": 120.0
+  },
+  {
+    "producto": "Naranjilla",
+    "fecha": "2026-12-09",
+    "precio": 1500.0
+  },
+  {
+    "producto": "Ñampí",
+    "fecha": "2026-12-09",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Papa amarilla primera Malla (45",
+    "fecha": "2026-12-09",
+    "precio": 32000.0
+  },
+  {
+    "producto": "Papa blanca primera Malla (45",
+    "fecha": "2026-12-09",
+    "precio": 35000.0
+  },
+  {
+    "producto": "Papa semilla Malla (45",
+    "fecha": "2026-12-09",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Papa semillón Malla (45",
+    "fecha": "2026-12-09",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Papaya híbrida",
+    "fecha": "2026-12-09",
+    "precio": 700.0
+  },
+  {
+    "producto": "Pepino",
+    "fecha": "2026-12-09",
+    "precio": 350.0
+  },
+  {
+    "producto": "Piña - grande",
+    "fecha": "2026-12-09",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Piña - mediana",
+    "fecha": "2026-12-09",
+    "precio": 800.0
+  },
+  {
+    "producto": "Piña - pequeña",
+    "fecha": "2026-12-09",
+    "precio": 600.0
+  },
+  {
+    "producto": "Pipa pelada",
+    "fecha": "2026-12-09",
+    "precio": 350.0
+  },
+  {
+    "producto": "Plátano primera (verde y maduro)",
+    "fecha": "2026-12-09",
+    "precio": 270.0
+  },
+  {
+    "producto": "Plátano segunda (verde y maduro)",
+    "fecha": "2026-12-09",
+    "precio": 200.0
+  },
+  {
+    "producto": "Remolacha",
+    "fecha": "2026-12-09",
+    "precio": 400.0
+  },
+  {
+    "producto": "Repollo morado",
+    "fecha": "2026-12-09",
+    "precio": 1800.0
+  },
+  {
+    "producto": "Repollo verde",
+    "fecha": "2026-12-09",
+    "precio": 500.0
+  },
+  {
+    "producto": "Sandía de campo - grande",
+    "fecha": "2026-12-09",
+    "precio": 600.0
+  },
+  {
+    "producto": "Sandía de campo - mediana",
+    "fecha": "2026-12-09",
+    "precio": 400.0
+  },
+  {
+    "producto": "Tamarindo",
+    "fecha": "2026-12-09",
+    "precio": 1800.0
+  },
+  {
+    "producto": "Tiquisque",
+    "fecha": "2026-12-09",
+    "precio": 2000.0
+  },
+  {
+    "producto": "Tomate primera Caja plástica (18",
+    "fecha": "2026-12-09",
+    "precio": 18000.0
+  },
+  {
+    "producto": "Tomate segunda Caja plástica (18",
+    "fecha": "2026-12-09",
+    "precio": 17000.0
+  },
+  {
+    "producto": "Tomate tercera Caja plástica (18",
+    "fecha": "2026-12-09",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Vainica",
+    "fecha": "2026-12-09",
+    "precio": 700.0
+  },
+  {
+    "producto": "Yuca parafinada",
+    "fecha": "2026-12-09",
+    "precio": 300.0
+  },
+  {
+    "producto": "Zanahoria primera Malla (45",
+    "fecha": "2026-12-09",
+    "precio": 35000.0
+  },
+  {
+    "producto": "Zucchini",
+    "fecha": "2026-12-09",
+    "precio": 400.0
+  },
+  {
+    "producto": "Apio verde (mata)",
+    "fecha": "2026-12-10",
+    "precio": 1300.0
+  },
+  {
+    "producto": "Ayote sazón",
+    "fecha": "2026-12-10",
+    "precio": 300.0
+  },
+  {
+    "producto": "Banano maduro criollo",
+    "fecha": "2026-12-10",
+    "precio": 35.0
+  },
+  {
+    "producto": "Banano rechazo de exportación (verde y maduro)",
+    "fecha": "2026-12-10",
+    "precio": 3500.0
+  },
+  {
+    "producto": "Brócoli",
+    "fecha": "2026-12-10",
+    "precio": 600.0
+  },
+  {
+    "producto": "Camote",
+    "fecha": "2026-12-10",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Cebolla seca amarilla burra",
+    "fecha": "2026-12-10",
+    "precio": 1700.0
+  },
+  {
+    "producto": "Cebolla seca amarilla suelta",
+    "fecha": "2026-12-10",
+    "precio": 1600.0
+  },
+  {
+    "producto": "Cebolla seca amarilla suelta importada",
+    "fecha": "2026-12-10",
+    "precio": 1700.0
+  },
+  {
+    "producto": "Cebolla seca amarilla trenza",
+    "fecha": "2026-12-10",
+    "precio": 1600.0
+  },
+  {
+    "producto": "Cebolla seca morada",
+    "fecha": "2026-12-10",
+    "precio": 1500.0
+  },
+  {
+    "producto": "Cebolla seca morada importada",
+    "fecha": "2026-12-10",
+    "precio": 2200.0
+  },
+  {
+    "producto": "Chayote tierno criollo",
+    "fecha": "2026-12-10",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Chayote tierno quelite",
+    "fecha": "2026-12-10",
+    "precio": 12000.0
+  },
+  {
+    "producto": "Chile dulce jumbo Caja",
+    "fecha": "2026-12-10",
+    "precio": 20000.0
+  },
+  {
+    "producto": "Chile dulce primera Caja",
+    "fecha": "2026-12-10",
+    "precio": 16000.0
+  },
+  {
+    "producto": "Chile dulce segunda Caja",
+    "fecha": "2026-12-10",
+    "precio": 13000.0
+  },
+  {
+    "producto": "Chile dulce tercera Caja",
+    "fecha": "2026-12-10",
+    "precio": 10000.0
+  },
+  {
+    "producto": "Coliflor",
+    "fecha": "2026-12-10",
+    "precio": 1200.0
+  },
+  {
+    "producto": "Culantro castilla Rollo de 10",
+    "fecha": "2026-12-10",
+    "precio": 800.0
+  },
+  {
+    "producto": "Elote",
+    "fecha": "2026-12-10",
+    "precio": 120.0
+  },
+  {
+    "producto": "Jengibre sazón",
+    "fecha": "2026-12-10",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Lechuga Americana",
+    "fecha": "2026-12-10",
+    "precio": 250.0
+  },
+  {
+    "producto": "Limón mandarina",
+    "fecha": "2026-12-10",
+    "precio": 60.0
+  },
+  {
+    "producto": "Limón mesino",
+    "fecha": "2026-12-10",
+    "precio": 120.0
+  },
+  {
+    "producto": "Manga grande Cavallini Caja plástica (17",
+    "fecha": "2026-12-10",
+    "precio": 18000.0
+  },
+  {
+    "producto": "Manga grande Keitt Caja plástica (17",
+    "fecha": "2026-12-10",
+    "precio": 12000.0
+  },
+  {
+    "producto": "Manga grande Tommy Caja plástica (17",
+    "fecha": "2026-12-10",
+    "precio": 18000.0
+  },
+  {
+    "producto": "Melón Cantaloupe",
+    "fecha": "2026-12-10",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Naranja dulce",
+    "fecha": "2026-12-10",
+    "precio": 120.0
+  },
+  {
+    "producto": "Ñampí",
+    "fecha": "2026-12-10",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Papa amarilla primera Malla (45",
+    "fecha": "2026-12-10",
+    "precio": 30000.0
+  },
+  {
+    "producto": "Papa blanca primera Malla (45",
+    "fecha": "2026-12-10",
+    "precio": 35000.0
+  },
+  {
+    "producto": "Papaya híbrida",
+    "fecha": "2026-12-10",
+    "precio": 700.0
+  },
+  {
+    "producto": "Pepino",
+    "fecha": "2026-12-10",
+    "precio": 350.0
+  },
+  {
+    "producto": "Piña - grande",
+    "fecha": "2026-12-10",
+    "precio": 1000.0
+  },
+  {
+    "producto": "Piña - mediana",
+    "fecha": "2026-12-10",
+    "precio": 800.0
+  },
+  {
+    "producto": "Piña - pequeña",
+    "fecha": "2026-12-10",
+    "precio": 700.0
+  },
+  {
+    "producto": "Plátano primera (verde y maduro)",
+    "fecha": "2026-12-10",
+    "precio": 280.0
+  },
+  {
+    "producto": "Plátano segunda (verde y maduro)",
+    "fecha": "2026-12-10",
+    "precio": 200.0
+  },
+  {
+    "producto": "Remolacha",
+    "fecha": "2026-12-10",
+    "precio": 400.0
+  },
+  {
+    "producto": "Repollo morado",
+    "fecha": "2026-12-10",
+    "precio": 1800.0
+  },
+  {
+    "producto": "Repollo verde",
+    "fecha": "2026-12-10",
+    "precio": 500.0
+  },
+  {
+    "producto": "Sandía de campo - grande",
+    "fecha": "2026-12-10",
+    "precio": 650.0
+  },
+  {
+    "producto": "Sandía de campo - mediana",
+    "fecha": "2026-12-10",
+    "precio": 400.0
+  },
+  {
+    "producto": "Tiquisque",
+    "fecha": "2026-12-10",
+    "precio": 2000.0
+  },
+  {
+    "producto": "Tomate primera Caja plástica (18",
+    "fecha": "2026-12-10",
+    "precio": 15000.0
+  },
+  {
+    "producto": "Tomate segunda Caja plástica (18",
+    "fecha": "2026-12-10",
+    "precio": 14000.0
+  },
+  {
+    "producto": "Tomate tercera Caja plástica (18",
+    "fecha": "2026-12-10",
+    "precio": 12000.0
+  },
+  {
+    "producto": "Vainica",
+    "fecha": "2026-12-10",
+    "precio": 700.0
+  },
+  {
+    "producto": "Yuca parafinada",
+    "fecha": "2026-12-10",
+    "precio": 300.0
+  },
+  {
+    "producto": "Zanahoria primera Malla (45",
+    "fecha": "2026-12-10",
+    "precio": 32000.0
+  }
+]
