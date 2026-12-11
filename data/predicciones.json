@@ -3,7 +3,7 @@
     "prediccion_proxima": 1800.0
   },
   "Apio verde (mata)": {
-    "prediccion_proxima": 1300.0
+    "prediccion_proxima": 1192.86
   },
   "Ayote sazón": {
     "prediccion_proxima": 300.0
@@ -15,7 +15,7 @@
     "prediccion_proxima": 600.0
   },
   "Banano maduro criollo": {
-    "prediccion_proxima": 35.38
+    "prediccion_proxima": 35.36
   },
   "Banano maduro rechazo de exportación": {
     "prediccion_proxima": 2797.7
@@ -24,10 +24,10 @@
     "prediccion_proxima": 2797.7
   },
   "Brócoli": {
-    "prediccion_proxima": 553.85
+    "prediccion_proxima": 557.14
   },
   "Camote": {
-    "prediccion_proxima": 984.62
+    "prediccion_proxima": 985.71
   },
   "Camote Zanahoria": {
     "prediccion_proxima": 1300.0
@@ -39,16 +39,16 @@
     "prediccion_proxima": 1212.9
   },
   "Cebolla seca amarilla burra": {
-    "prediccion_proxima": 1753.85
+    "prediccion_proxima": 1750.0
   },
   "Cebolla seca amarilla suelta": {
-    "prediccion_proxima": 1650.0
+    "prediccion_proxima": 1646.43
   },
   "Cebolla seca amarilla trenza": {
-    "prediccion_proxima": 1650.0
+    "prediccion_proxima": 1700.0
   },
   "Cebolla seca morada": {
-    "prediccion_proxima": 1538.46
+    "prediccion_proxima": 1428.57
   },
   "Cebollino": {
     "prediccion_proxima": 250.0
@@ -57,28 +57,28 @@
     "prediccion_proxima": 15000.0
   },
   "Chayote tierno quelite": {
-    "prediccion_proxima": 12153.85
+    "prediccion_proxima": 10000.0
   },
   "Chile dulce jumbo Caja": {
-    "prediccion_proxima": 18923.08
+    "prediccion_proxima": 21142.86
   },
   "Chile dulce primera Caja": {
-    "prediccion_proxima": 14769.23
+    "prediccion_proxima": 15928.57
   },
   "Chile dulce segunda Caja": {
-    "prediccion_proxima": 11692.31
+    "prediccion_proxima": 12857.14
   },
   "Chile dulce tercera Caja": {
-    "prediccion_proxima": 9307.69
+    "prediccion_proxima": 9357.14
   },
   "Coco": {
     "prediccion_proxima": 500.0
   },
   "Coliflor": {
-    "prediccion_proxima": 1176.92
+    "prediccion_proxima": 1500.0
   },
   "Culantro castilla Rollo de 10": {
-    "prediccion_proxima": 784.62
+    "prediccion_proxima": 1000.0
   },
   "Elote": {
     "prediccion_proxima": 120.0
@@ -102,16 +102,16 @@
     "prediccion_proxima": 13055.56
   },
   "Lechuga Americana": {
-    "prediccion_proxima": 246.15
+    "prediccion_proxima": 246.43
   },
   "Limón dulce": {
     "prediccion_proxima": 133.33
   },
   "Limón mandarina": {
-    "prediccion_proxima": 60.77
+    "prediccion_proxima": 60.71
   },
   "Limón mesino": {
-    "prediccion_proxima": 121.54
+    "prediccion_proxima": 121.43
   },
   "Mamón chino injertado": {
     "prediccion_proxima": 748.03
@@ -123,10 +123,10 @@
     "prediccion_proxima": 150.0
   },
   "Manga grande Cavallini Caja plástica (17": {
-    "prediccion_proxima": 17692.31
+    "prediccion_proxima": 17714.29
   },
   "Manga grande Tommy Caja plástica (17": {
-    "prediccion_proxima": 17818.18
+    "prediccion_proxima": 17833.33
   },
   "Manzana Anna de Costa Rica": {
     "prediccion_proxima": 1500.0
@@ -135,7 +135,7 @@
     "prediccion_proxima": 1300.0
   },
   "Melón Cantaloupe": {
-    "prediccion_proxima": 1015.38
+    "prediccion_proxima": 1121.43
   },
   "Mora congelada": {
     "prediccion_proxima": 1800.0
@@ -147,7 +147,7 @@
     "prediccion_proxima": 1100.0
   },
   "Naranja dulce": {
-    "prediccion_proxima": 121.54
+    "prediccion_proxima": 121.43
   },
   "Naranjilla": {
     "prediccion_proxima": 1500.0
@@ -156,28 +156,28 @@
     "prediccion_proxima": 1000.0
   },
   "Papa amarilla primera Malla (45": {
-    "prediccion_proxima": 30769.23
+    "prediccion_proxima": 30714.29
   },
   "Papa blanca primera Malla (45": {
-    "prediccion_proxima": 35923.08
+    "prediccion_proxima": 33714.29
   },
   "Papa polilla Malla (45": {
     "prediccion_proxima": 4000.0
   },
   "Papa semilla Malla (45": {
-    "prediccion_proxima": 15714.29
+    "prediccion_proxima": 12250.0
   },
   "Papa semillón Malla (45": {
-    "prediccion_proxima": 15714.29
+    "prediccion_proxima": 12250.0
   },
   "Papaya híbrida": {
-    "prediccion_proxima": 692.31
+    "prediccion_proxima": 692.86
   },
   "Pejibaye": {
     "prediccion_proxima": 991.67
   },
   "Pepino": {
-    "prediccion_proxima": 353.85
+    "prediccion_proxima": 353.57
   },
   "Piña - grande": {
     "prediccion_proxima": 1000.0
@@ -186,7 +186,7 @@
     "prediccion_proxima": 800.0
   },
   "Piña - pequeña": {
-    "prediccion_proxima": 707.69
+    "prediccion_proxima": 707.14
   },
   "Pipa pelada": {
     "prediccion_proxima": 350.0
@@ -204,16 +204,16 @@
     "prediccion_proxima": 400.0
   },
   "Repollo morado": {
-    "prediccion_proxima": 1800.0
+    "prediccion_proxima": 1692.86
   },
   "Repollo verde": {
-    "prediccion_proxima": 492.31
+    "prediccion_proxima": 492.86
   },
   "Sandía de campo - grande": {
-    "prediccion_proxima": 646.15
+    "prediccion_proxima": 700.0
   },
   "Sandía de campo - mediana": {
-    "prediccion_proxima": 392.31
+    "prediccion_proxima": 500.0
   },
   "Tamarindo": {
     "prediccion_proxima": 1800.0
@@ -222,16 +222,16 @@
     "prediccion_proxima": 2000.0
   },
   "Tomate primera Caja plástica (18": {
-    "prediccion_proxima": 14692.31
+    "prediccion_proxima": 14714.29
   },
   "Tomate segunda Caja plástica (18": {
-    "prediccion_proxima": 13769.23
+    "prediccion_proxima": 13785.71
   },
   "Tomate tercera Caja plástica (18": {
-    "prediccion_proxima": 11846.15
+    "prediccion_proxima": 11857.14
   },
   "Vainica": {
-    "prediccion_proxima": 707.69
+    "prediccion_proxima": 707.14
   },
   "Yuca parafinada": {
     "prediccion_proxima": 300.0
@@ -240,13 +240,13 @@
     "prediccion_proxima": 150.0
   },
   "Zanahoria primera Malla (45": {
-    "prediccion_proxima": 31769.23
+    "prediccion_proxima": 31785.71
   },
   "Zuquini": {
     "prediccion_proxima": 608.14
   },
   "Cebolla seca amarilla suelta importada": {
-    "prediccion_proxima": 1785.71
+    "prediccion_proxima": 1775.0
   },
   "Cebolla seca morada importada": {
     "prediccion_proxima": 1300.0
@@ -258,7 +258,7 @@
     "prediccion_proxima": 2004.08
   },
   "Manga grande Keitt Caja plástica (17": {
-    "prediccion_proxima": 11769.23
+    "prediccion_proxima": 11785.71
   },
   "Manga pequeña Mora Caja plástica (17": {
     "prediccion_proxima": 6000.0
@@ -282,13 +282,13 @@
     "prediccion_proxima": 1000.0
   },
   "Banano rechazo de exportación (verde y maduro)": {
-    "prediccion_proxima": 3538.46
+    "prediccion_proxima": 3535.71
   },
   "Plátano primera (verde y maduro)": {
-    "prediccion_proxima": 283.08
+    "prediccion_proxima": 282.86
   },
   "Plátano segunda (verde y maduro)": {
-    "prediccion_proxima": 201.54
+    "prediccion_proxima": 201.43
   },
   "Aguacate Hass de Costa Rica - Super Extra": {
     "prediccion_proxima": 1583.33
@@ -447,7 +447,7 @@
     "prediccion_proxima": 0.0
   },
   "Zucchini": {
-    "prediccion_proxima": 428.57
+    "prediccion_proxima": 537.5
   },
   "Chayote tierno quelite Java": {
     "prediccion_proxima": 180.0
